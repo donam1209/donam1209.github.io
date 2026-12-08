@@ -1,75 +1,2191 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./acssets/css/base.css">
-    <link rel="shortcut icon" href="./acssets/photo/avt.jpg" type="image/x-icon">
-    <title>Profile NVB</title>
-</head>
-<body>
-    <div class="container">
-        <div class="main">
-            <div class="tools-bar">
-                <button title="switch to dark mode" class="btn switch-mode">
-                    <i class="fa-solid fa-circle-half-stroke txt"></i>
-                </button>
-            </div>
-            <div class="informations">
-                <div class="text">
-                    <div class="name txt">Hi, I'm Nam</div>
-                    <div class="quote">
-                        <i class="txt ">
-                            "In life, you will surely meet someone who is not your type at first,
-                            or even very ordinary in your eyes. But somehow they enter your life 
-                            and you fall for them so much that just looking at their picture can make you smile unconsciously. 
-                            That is love, it does not come from any reason, it is simply love.." <br> -Paulo Coelho-
-                        </i>
-                    </div>
-                </div>
-                <div class="avatar">
-                    <img class="avatar-img" src="./acssets/photo/avt.jpg" alt="">
-                </div>
-            </div>
-            <div class="contact">
-                <a href="https://www.facebook.com/profile.php?id=100022082372099" target="_blank"  class="ico facebook">
-                    <i class="fa-brands fa-facebook btn color-mode"></i>
-                    <div class="title-ico txt">facebook</div>
-                </a>
-                <a href="https://www.instagram.com/nvbinh.7/" target="_blank" class="ico instar">
-                    <i class="fa-brands fa-instagram btn color-mode"></i>
-                    <div class="title-ico txt">instagram</div>
-                </a>
-                <a href="https://www.tiktok.com/@nvb.7" target="_blank"  class="ico tiktok">
-                    <i class="fa-brands fa-tiktok btn color-mode"></i>
-                    <div class="title-ico txt">tiktok</div>
-                </a>
-                <a href="https://github.com/donam1209/namdo1209.github.io7" target="_blank"  class="ico github">
-                    <i class="fa-brands fa-github btn color-mode"></i>
-                    <div class="title-ico txt">github</div>
-                </a>
-            </div>
-            <div class="outstanding">
-                <a target="_blank" href="https://nvb07.github.io/starlight/" class="item starlight">
-                    <img src="./acssets/photo/item-img/starlight.png" alt="" class="item-img">
-                    <div class="item-name txt">Profile music</div>
-                </a>
-                <a target="_blank" href="https://softwarenvb.vercel.app/" class="item programs">
-                    <img src="./acssets/photo/item-img/programs.png" alt="" class="item-img">
-                    <div class="item-name txt">Programs B7</div>
-                </a>
-                <a target="_blank" href="https://tictactoe-nvb07.vercel.app/" class="item tictactoe">
-                    <img src="./acssets/photo/item-img/tictactoe.png" alt="" class="item-img">
-                    <div class="item-name txt">Tictactoe Game</div>
-                </a>
-            </div>
-        </div>
+<html lang="vi"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="NAM.DO — không gian cá nhân của Đỗ Nam, kỹ sư điện – tự động hóa. Dự án, Tech Lab, hình ảnh và ghi chép về công nghệ." /><link rel="canonical" href="https://donam1209.github.io/" /><meta property="og:type" content="website" /><meta property="og:title" content="NAM.DO — Personal Digital Space" /><meta property="og:description" content="NAM.DO — không gian cá nhân của Đỗ Nam, kỹ sư điện – tự động hóa. Dự án, Tech Lab, hình ảnh và ghi chép về công nghệ." /><meta property="og:url" content="https://donam1209.github.io/" /><title>NAM.DO — Personal Digital Space</title><script>
+try { if (localStorage.getItem('namdo.theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+</script><link rel="stylesheet" href="/assets/preview-fonts.css" /><link rel="icon" type="image/svg+xml" href="/assets/namdo-mark.svg" /><style>:root {
+  color-scheme: dark;
+  --bg: #05070b; --bg-alt: #0b1018; --surface: #101722; --ink: #f4f7fa;
+  --text: #a8b6c8; --muted: #879ab2; --line: #202b3a; --cyan: #00d9ff; --blue: #467cff;
+  --accent-ink: #05141a; --header: rgb(5 7 11 / .84); --hero: #05070b;
+  --display: 'Space Grotesk', 'Be Vietnam Pro', Arial, sans-serif;
+  --body: 'Be Vietnam Pro', Arial, sans-serif;
+  --mono: 'JetBrains Mono', Consolas, monospace;
+  --gutter: clamp(20px, 5.7vw, 118px); --header-h: 72px;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #eef2f7; --bg-alt: #e3ebf4; --surface: #f7faff; --ink: #122035;
+  --text: #394e69; --muted: #506680; --line: #b9c9d9; --cyan: #00687e; --blue: #2456bd;
+  --accent-ink: #fff; --header: rgb(239 244 249 / .91); --hero: #e9f2f8;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 14px); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.75 var(--body); }
+img, svg, video { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+button { color: inherit; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 5px; }
+[hidden] { display: none !important; }
+figure, h1, h2, h3, p { margin: 0; }
+ul { padding: 0; margin: 0; }
+::selection { background: var(--cyan); color: var(--accent-ink); }
+.wrap { width: min(100% - 2 * var(--gutter), 1440px); margin-inline: auto; }
+.icon { width: 20px; height: 20px; flex: none; }
+.skip { position: fixed; top: 8px; left: 12px; z-index: 100; padding: 10px 16px; background: var(--surface); transform: translateY(-140%); }
+.skip:focus { transform: translateY(0); }
+.site-header { position: fixed; inset: 0 0 auto; z-index: 20; height: var(--header-h); background: var(--header); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
+.header-inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 100%; gap: 18px; }
+.brand { display: inline-flex; gap: 11px; align-items: center; width: max-content; font: 700 20px/1 var(--display); letter-spacing: .025em; }
+.brand svg { width: 34px; height: 34px; color: var(--cyan); }
+.brand-dot, .period { color: var(--cyan); }
+.nav { display: flex; align-items: center; gap: clamp(14px, 2vw, 34px); }
+.nav a { position: relative; display: grid; place-items: center; min-height: 44px; white-space: nowrap; color: var(--text); font-size: 12px; font-weight: 600; transition: color .18s; }
+.nav a:hover, .nav a[aria-current] { color: var(--ink); }
+.nav a[aria-current]::after { content: ''; position: absolute; bottom: 1px; width: 12px; height: 1px; background: var(--cyan); }
+.header-actions { display: flex; gap: 8px; align-items: center; justify-self: end; }
+.icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); color: var(--ink); background: transparent; border-radius: 5px; }
+.icon-btn:hover { color: var(--cyan); border-color: var(--cyan); }
+.header-contact { color: var(--cyan); }
+.menu-btn, .theme-light, :root[data-theme='light'] .theme-dark { display: none; }
+:root[data-theme='light'] .theme-light { display: block; }
+.eyebrow { display: flex; align-items: center; gap: 11px; color: var(--cyan); font: 600 12px/1.5 var(--mono); letter-spacing: .18em; }
+.eyebrow::before { content: ''; width: 24px; height: 1px; background: currentColor; }
+.hero { position: relative; isolation: isolate; min-height: min(890px, 100svh); display: flex; flex-direction: column; padding-top: var(--header-h); overflow: clip; background: var(--hero); }
+.hero-grid { position: absolute; z-index: -1; inset: 0; background: radial-gradient(ellipse at 73% 44%, rgb(10 110 157 / .18), transparent 45%), linear-gradient(90deg, rgb(120 160 192 / .065) 1px, transparent 1px), linear-gradient(rgb(120 160 192 / .065) 1px, transparent 1px); background-size: auto, 62px 62px, 62px 62px; mask-image: linear-gradient(to bottom, transparent, black 23%, black 73%, transparent); }
+.hero-main { flex: 1; min-height: 620px; display: grid; grid-template-columns: 45% 55%; align-items: center; }
+.hero-copy { z-index: 2; padding-block: clamp(40px, 7vh, 86px); }
+.hero-kicker { margin-bottom: clamp(32px, 3.15vw, 49px); }
+.hero-kicker::before { content: none; }
+.signal { width: 8px; height: 8px; background: var(--cyan); border-radius: 50%; box-shadow: 0 0 15px #00d9ff91; }
+.hero h1 { width: max-content; font: 700 clamp(74px, 8.65vw, 142px)/.92 var(--display); letter-spacing: -.068em; }
+.hero h1 .hero-name { display: block; }
+.hero h1 .hero-brand { display: block; margin-top: 12px; color: var(--cyan); background: linear-gradient(117deg, #a8f1ff, #32c9ff 56%, #5b87ff 100%); background-clip: text; -webkit-text-fill-color: transparent; }
+:root[data-theme='light'] .hero h1 .hero-brand { background-image: linear-gradient(117deg, #00677f, #254faf); }
+.hero-role { margin-top: 25px; font-weight: 600; font-size: clamp(15px, 1.45vw, 22px); }
+.hero-slogan { color: var(--cyan); font: 500 12px/1.5 var(--mono); letter-spacing: .035em; margin-top: 3px; }
+.hero-intro { color: var(--text); max-width: 44ch; margin-top: 19px; font-size: 14px; line-height: 1.85; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: clamp(9px, 1.4vw, 22px); min-height: 49px; padding: 0 17px; border: 1px solid var(--line); border-radius: 4px; font-size: 12px; font-weight: 700; transition: border-color .2s, background .2s; }
+.button .icon { width: 17px; height: 17px; }
+.button.primary { background: var(--cyan); border-color: var(--cyan); color: var(--accent-ink); }
+.button.primary:hover { filter: brightness(1.13); }
+.button.secondary { background: var(--header); }
+.button.secondary:hover { border-color: var(--cyan); }
+.hero-visual { position: relative; min-width: 0; align-self: center; aspect-ratio: 1.1; margin: 0 -2.1vw 0 -1.1vw; display: grid; place-items: center; }
+.visual-frame { position: absolute; inset: 6% 1% 9% 5%; border: 1px solid color-mix(in srgb, var(--line) 77%, transparent); pointer-events: none; }
+.visual-frame::before, .visual-frame::after { content: ''; position: absolute; width: 16px; height: 16px; opacity: .75; }
+.visual-frame::before { top: -1px; left: -1px; border: solid var(--cyan); border-width: 1px 0 0 1px; }
+.visual-frame::after { bottom: -1px; right: -1px; border: solid var(--cyan); border-width: 0 1px 1px 0; }
+.core-fallback { grid-area: 1/1; width: 100%; opacity: 1; transition: opacity .45s; }
+.hero-visual.webgl-ready .core-fallback { opacity: 0; }
+.hero-visual figcaption { position: absolute; display: flex; gap: 10px; align-items: flex-start; bottom: 3%; left: 9%; border: 1px solid var(--line); padding: 11px 14px; background: var(--header); color: var(--ink); font: 600 10px/1.55 var(--mono); letter-spacing: .13em; z-index: 2; }
+.hero-visual figcaption small { display: block; color: var(--muted); font-size: 9px; letter-spacing: .08em; }
+.core-mark { width: 7px; height: 7px; margin-top: 4px; border: 1px solid var(--cyan); transform: rotate(45deg); }
+.core-axis { position: absolute; right: 5%; bottom: 14%; color: var(--muted); font: 500 9px/1.6 var(--mono); }
+.core-axis i { display: inline-block; vertical-align: bottom; width: 20px; height: 19px; border: solid var(--cyan); border-width: 0 0 1px 1px; }
+.core-canvas { position: fixed; z-index: 1; pointer-events: none; top: 0; left: 0; opacity: 0; }
+.hero-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 64px; border-top: 1px solid var(--line); color: var(--muted); font: 500 10px/1.5 var(--mono); letter-spacing: .095em; }
+.hero-foot a, .hero-location { display: inline-flex; align-items: center; gap: 8px; }
+.hero-foot a { min-height: 44px; }
+.hero-foot a:hover, .hero-foot b, .hero-foot .icon { color: var(--cyan); }
+.hero-foot .icon { width: 14px; height: 14px; }
+.section { position: relative; padding-block: clamp(72px, 9vw, 146px); border-top: 1px solid var(--line); }
+.section > .wrap, .philosophy > .wrap { position: relative; z-index: 2; }
+.section h2, .philosophy h2 { font: 700 clamp(42px, 5.3vw, 88px)/1.01 var(--display); letter-spacing: -.066em; overflow-wrap: anywhere; }
+.section h2 { margin-top: 15px; }
+.section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 36px; }
+.section-head p:not(.eyebrow) { color: var(--text); margin-top: 14px; }
+.text-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; width: max-content; max-width: 100%; color: var(--cyan); font-weight: 600; font-size: 13px; border-bottom: 1px solid var(--line); }
+.text-link .icon { width: 16px; height: 16px; }
+.text-link:hover { border-color: currentColor; }
+.about { background: linear-gradient(125deg, var(--bg-alt), var(--bg) 65%); }
+.split-about { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 9vw, 148px); align-items: center; }
+.portrait { position: relative; display: grid; min-width: 0; min-height: 320px; aspect-ratio: .91; border: 1px solid var(--line); padding: 13px; background: var(--bg); }
+.portrait > :not(.portrait-caption) { grid-area: 1/1; }
+.portrait-placeholder { display: grid; place-content: center; justify-items: center; gap: 17px; background: radial-gradient(circle, rgb(22 113 151 / .15), transparent 65%), repeating-linear-gradient(0deg, transparent 0 34px, rgb(110 150 172 / .11) 34px 35px), repeating-linear-gradient(90deg, transparent 0 34px, rgb(110 150 172 / .11) 34px 35px), var(--bg-alt); color: var(--text); font: 500 11px/1.7 var(--mono); }
+.portrait-placeholder .icon { color: var(--cyan); width: 64px; height: 64px; opacity: .6; }
+.portrait-config { z-index: 1; pointer-events: none; overflow: hidden; }
+.portrait-config img { width: 100%; height: 100%; object-fit: cover; }
+.portrait-config .widget { margin: 0; height: 100%; }
+.portrait-caption { position: absolute; z-index: 2; bottom: 25px; left: 25px; right: 25px; display: flex; justify-content: space-between; gap: 7px; padding: 8px 12px; background: var(--header); color: var(--text); font: 600 10px/1.5 var(--mono); letter-spacing: .13em; }
+.about-copy p:not(.eyebrow) { color: var(--text); margin-top: 14px; max-width: 58ch; }
+.about-copy .lead { color: var(--ink) !important; font-weight: 600; font-size: 17px; margin-top: 21px !important; }
+.about-copy .text-link { margin-top: 13px; }
+.philosophy { padding-block: clamp(68px, 9vw, 132px); border-top: 1px solid var(--line); background: radial-gradient(ellipse at 78% 100%, rgb(32 111 167 / .21), transparent 60%), linear-gradient(165deg, var(--bg-alt), var(--bg) 80%); }
+.philosophy-inner { display: grid; grid-template-columns: 1fr auto; gap: 35px; align-items: end; }
+.philosophy h2 { margin-top: 18px; font-size: clamp(35px, 5.1vw, 78px); }
+.philosophy em { color: var(--cyan); font-style: normal; }
+.principles { list-style: none; color: var(--text); font: 500 12px/2.2 var(--mono); }
+.principles li::before { content: '+'; margin-right: 11px; color: var(--cyan); }
+.bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; }
+.discipline { min-width: 0; grid-column: span 3; padding: clamp(20px, 2.8vw, 42px); min-height: 224px; border: 1px solid var(--line); border-radius: 6px; background: radial-gradient(at 90% 0%, rgb(26 122 160 / .12), transparent 68%), var(--bg-alt); }
+.discipline.wide { grid-column: span 6; min-height: 208px; }
+.discipline > .icon { color: var(--cyan); width: 36px; height: 36px; margin-bottom: 28px; }
+.discipline h3, .card h3 { font: 700 clamp(19px, 1.75vw, 28px)/1.2 var(--display); letter-spacing: -.025em; }
+.discipline p, .card p { color: var(--text); margin-top: 10px; font-size: 13px; }
+.projects, .lab, .contact { background: radial-gradient(ellipse at 90% 14%, rgb(14 93 139 / .18), transparent 48%), var(--bg); }
+.project-grid, .blog-grid, .archive-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.blog-grid, .archive-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card { min-width: 0; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-alt); overflow: hidden; transition: border-color .25s, transform .25s; break-inside: avoid; }
+.card:hover, .card:focus-within { border-color: var(--cyan); }
+.card-media { display: grid; position: relative; place-items: center; aspect-ratio: 16/9; overflow: hidden; background: radial-gradient(ellipse at 60% 40%, rgb(0 128 172 / .17), transparent 70%), var(--surface); color: var(--cyan); }
+.card-media > .icon { width: 48px; height: 48px; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
+.card:hover .card-media img { transform: scale(1.035); }
+.card-content { display: block; padding: clamp(17px, 2.4vw, 31px); }
+.card-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 9px; color: var(--muted); font: 500 10px/1.65 var(--mono); }
+.tag { color: var(--cyan); }
+.card-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin-top: 5px; color: var(--cyan); font-size: 12px; font-weight: 600; }
+.card-link .icon { width: 14px; height: 14px; }
+.empty { grid-column: 1/-1; padding: clamp(22px, 4vw, 45px); border: 1px dashed var(--line); color: var(--text); }
+.filters { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
+.filter { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); background: var(--bg-alt); border-radius: 4px; font: 500 11px/1.1 var(--mono); }
+.filter[aria-pressed='true'] { border-color: var(--cyan); color: var(--cyan); }
+.masonry { columns: 3; column-gap: 14px; }
+.masonry .card { display: inline-block; width: 100%; margin-bottom: 14px; }
+.masonry .empty { column-span: all; }
+.masonry .card-media { width: 100%; padding: 0; border: 0; display: block; aspect-ratio: auto; }
+.masonry .card-media:focus-visible { outline-offset: -4px; }
+.masonry .card-media img { height: auto; }
+.masonry .card-media > .icon { margin: 38px auto; }
+.masonry .card-content { padding: 15px 18px; }
+.masonry .card h3 { font-size: 20px; }
+.lab-list { border-top: 1px solid var(--line); }
+.lab-list .card { display: grid; grid-template-columns: minmax(100px, 22%) 1fr auto; gap: clamp(14px, 2.4vw, 33px); align-items: center; min-height: 112px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding: 16px 8px; }
+.lab-list .card:hover { background: var(--bg-alt); }
+.lab-list .card-content { display: contents; }
+.lab-list .card-meta { margin: 0; }
+.lab-list .card-title p { margin-top: 5px; }
+.lab-list .card-link { margin: 0; }
+.search { display: flex; gap: 8px; max-width: 460px; margin-bottom: 23px; }
+.search input { flex: 1; min-width: 0; width: 100%; padding: 8px 14px; background: var(--bg-alt); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; }
+.search input::placeholder { color: var(--muted); }
+.contact { overflow: clip; }
+.contact-inner { display: grid; justify-items: start; gap: 16px; }
+.contact h2 { margin: 0; }
+.contact p:not(.eyebrow) { color: var(--text); }
+.contact-config { display: flex; gap: 10px; flex-wrap: wrap; }
+.contact-inner:has(.contact-config a, .text-link) .contact-placeholder { display: none; }
+.site-footer { background: var(--bg-alt); border-top: 1px solid var(--line); padding-block: 38px 26px; }
+.footer-top, .footer-bottom { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 18px; color: var(--text); }
+.footer-top .brand { color: var(--ink); }
+.footer-top p { margin-top: 12px; font-size: 13px; }
+.footer-top > span, .footer-bottom { font: 500 11px/1.6 var(--mono); }
+.footer-bottom { border-top: 1px solid var(--line); margin-top: 26px; padding-top: 18px; }
+.footer-bottom strong { color: var(--ink); }
+.archive, .article-wrap { padding-block: calc(var(--header-h) + 62px) 94px; min-height: 67vh; }
+.archive-head { margin-bottom: 30px; }
+.archive h1, .post-heading h1 { margin-block: 12px 16px; font: 700 clamp(38px, 6vw, 102px)/1.02 var(--display); letter-spacing: -.068em; overflow-wrap: anywhere; }
+.archive-head p:not(.eyebrow) { color: var(--text); }
+.archive-links, .post-labels, .pager { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 15px; }
+.archive-links { margin-block: 16px 25px; }
+.archive-links a, .post-labels a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 11px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: 500 11px/1.4 var(--mono); overflow-wrap: anywhere; }
+.archive-links a:hover, .post-labels a:hover { color: var(--cyan); border-color: currentColor; }
+.pager { justify-content: space-between; margin-top: 31px; }
+.post-shell { width: min(100%, 800px); margin-inline: auto; }
+.post-heading { padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.post-heading h1 { font-size: clamp(38px, 5.3vw, 77px); }
+.post-heading time { color: var(--muted); font: 500 12px/1.5 var(--mono); }
+.post-labels { margin-top: 15px; }
+.article-body { font-size: clamp(15px, 1.5vw, 17px); line-height: 1.85; margin-block: 30px; color: var(--text); overflow-wrap: anywhere; }
+.article-body h2, .article-body h3, .related h2, .article-toc h2 { color: var(--ink); font: 700 clamp(23px, 3.5vw, 36px)/1.21 var(--display); letter-spacing: -.035em; margin-block: 30px 13px; }
+.article-body h3 { font-size: 23px; }
+.article-body p, .article-body figure, .article-body blockquote, .article-body pre, .article-body .table-scroll { margin-block: 16px; }
+.article-body ul, .article-body ol { padding-inline-start: 24px; }
+.article-body a, .article-toc a { color: var(--cyan); text-decoration: underline; text-underline-offset: 4px; }
+.article-body figure img, .article-body .separator img { max-width: 100%; height: auto; margin-inline: auto; }
+.article-body figcaption { color: var(--muted); text-align: center; font-size: 13px; margin-top: 8px; }
+.article-body img { border-radius: 4px; }
+.article-body iframe { max-width: 100%; width: 100%; height: auto; aspect-ratio: 16/9; border: 0; }
+.article-body pre, .article-body .table-scroll, .article-body .formula { overflow: auto; max-width: 100%; }
+.article-body pre, .article-body blockquote, .article-body .note, .article-toc { padding: clamp(13px, 3vw, 23px); background: var(--bg-alt); border: 1px solid var(--line); border-radius: 5px; }
+.article-body blockquote { border-inline-start: 3px solid var(--cyan); margin-inline: 0; }
+.article-body code { color: var(--ink); font: 500 .86em/1.7 var(--mono); }
+.article-body .tok-keyword { color: var(--cyan); }.article-body .tok-value { color: #cf9c5c; }.article-body .tok-comment { color: var(--muted); }.article-body .tok-tag { color: color-mix(in srgb,var(--blue),var(--ink) 40%); }
+.article-body table { border-collapse: collapse; width: 100%; }
+.article-body td, .article-body th { border: 1px solid var(--line); padding: 9px 12px; text-align: left; }
+.article-toc { margin-top: 24px; }.article-toc h2 { margin-top: 0; font-size: 22px; }.article-toc ol { padding-inline-start: 23px; margin-bottom: 0; }
+.toc-sub { margin-inline-start: 17px; }
+.related { border-top: 1px solid var(--line); margin-top: 35px; }.related ul { padding-inline-start: 20px; }.related a { color: var(--cyan); }
+.photo-open { display: block; width: fit-content; max-width: 100%; padding: 0; margin-inline: auto; border: 0; border-radius: 4px; background: transparent; cursor: zoom-in; }
+.lightbox { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: #070b11; color: #f4f7fa; }
+.lightbox[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.lightbox::backdrop { background: #070b11; }
+.lightbox-bar, .lightbox-controls { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 12px clamp(12px, 4vw, 44px); font: 500 12px/1.5 var(--mono); }
+.lightbox .icon-btn { color: #f4f7fa; border-color: #536677; }
+.lightbox-stage { display: grid; place-items: center; overflow: auto; touch-action: pan-y pinch-zoom; }
+.lightbox-stage img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+.lightbox-stage.zoomed { display: block; touch-action: auto; }
+.lightbox-stage.zoomed img { width: 160%; max-width: none; height: auto; min-height: 100%; object-fit: contain; }
+.lightbox-controls p { text-align: center; }
+body:has(.lightbox[open]) { overflow: hidden; }
+.attribution { padding: 8px; color: var(--muted); text-align: center; font-size: 11px; }
+body#layout { padding-top: 100px; }
+body#layout .site-header { position: static; }
+
+@media (min-width: 1600px) { .hero { min-height: min(1040px, 100svh); } }
+@media (max-width: 1090px) { .header-inner { width: min(100% - 36px, 1440px); }.hero-main { min-height: 565px; }.discipline { grid-column: span 6; }.contact-inner { max-width: calc(100% - 2 * var(--gutter)); } }
+@media (max-width: 860px) {
+  :root { --header-h: 63px; }
+  .header-inner { display: flex; justify-content: space-between; }
+  .menu-btn { display: inline-grid; }
+  .nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: stretch; gap: 0; background: var(--bg-alt); padding: 8px var(--gutter) 16px; border-bottom: 1px solid var(--line); }
+  .nav.is-open, .site-header:focus-within .nav.no-script { display: flex; }
+  .nav a { justify-content: start; min-height: 47px; font-size: 14px; }
+  .nav a[aria-current]::after { left: 0; bottom: 5px; }
+  .hero-main { grid-template-columns: 48% 52%; }
+  .hero h1 { font-size: clamp(60px, 10vw, 87px); }
+  .hero-visual { margin-inline: -5% -4%; }
+  .blog-grid, .archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  .hero { min-height: 0; }
+  .hero-main { min-height: 0; display: flex; flex-direction: column; align-items: stretch; }
+  .hero-copy { padding: 45px 0 4px; }
+  .hero-kicker { margin-bottom: 28px; }
+  .hero h1 { font-size: clamp(65px, 15vw, 96px); }
+  .hero h1 .hero-brand { margin-top: 7px; }
+  .hero-role { margin-top: 19px; }
+  .hero-intro { margin-top: 14px; }
+  .hero-actions { margin-top: 20px; }
+  .hero-visual { width: 100%; max-width: 480px; margin: -2% auto 12px; }
+  .hero-foot { min-height: 62px; }
+  .hero-disciplines { display: none; }
+  .section-head, .split-about, .philosophy-inner { display: grid; grid-template-columns: 1fr; align-items: start; }
+  .section-head { gap: 12px; margin-bottom: 24px; }
+  .split-about .portrait { order: 2; min-height: 0; aspect-ratio: 1.12; }
+  .principles { columns: 2; }
+  .bento { gap: 8px; }
+  .discipline { padding: 16px; min-height: 190px; }
+  .discipline .icon { width: 30px; height: 30px; margin-bottom: 16px; }
+  .discipline h3 { font-size: 17px; overflow-wrap: anywhere; }
+  .discipline p { font-size: 12px; }
+  .project-grid, .blog-grid, .archive-grid { grid-template-columns: 1fr; }
+  .masonry { columns: 2; column-gap: 9px; }
+  .masonry .card { margin-bottom: 9px; }
+  .masonry .card-content { padding: 11px; }
+  .masonry .card h3 { font-size: 17px; }
+  .lab-list .card { grid-template-columns: 1fr auto; gap: 3px 12px; }
+  .lab-list .card-meta { grid-column: 1/-1; }
+  .lab-list .card-link { font-size: 0; }
+  .lab-list .card-link .icon { width: 20px; height: 20px; }
+  .footer-top, .footer-bottom { align-items: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  .card:hover .card-media img { transform: none; }
+}
+
+/* Shared motion values. Scroll position remains native. */
+:root {
+  --motion-micro: 180ms;
+  --motion-component: 380ms;
+  --motion-page: 430ms;
+  --motion-ease: cubic-bezier(.2,.75,.27,1);
+  --motion-border: color-mix(in srgb, var(--cyan) 48%, var(--line));
+}
+.hero { isolation: auto; background: linear-gradient(to bottom, var(--hero) 56%, var(--bg)); }
+.hero-grid {
+  z-index: 0;
+  background: radial-gradient(ellipse at 74% var(--horizon, 42%), rgb(10 110 157 / .24), transparent 46%),
+    linear-gradient(90deg, rgb(120 160 192 / .065) 1px, transparent 1px), linear-gradient(rgb(120 160 192 / .065) 1px, transparent 1px);
+  background-size: auto, 62px 62px, 62px 62px;
+}
+.core-canvas { z-index: 1; position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; contain: layout paint; }
+.hero-copy, .hero-foot, .section > .wrap, .philosophy > .wrap, .site-footer > .wrap { position: relative; z-index: 3; }
+.hero-visual .core-fallback, .hero-visual figcaption, .core-axis { position: relative; z-index: 3; }
+.hero-visual figcaption, .hero-visual .core-axis { position: absolute; }
+.hero-visual.webgl-ready .core-fallback { visibility: hidden; }
+.hero-visual:not(.webgl-ready) .core-fallback { visibility: visible; }
+.hero-visual .visual-frame { z-index: 0; }
+.section, .philosophy { border-top: 0; isolation: auto; }
+.section::before, .philosophy::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  mask-image: linear-gradient(0deg, transparent, #000 23%, #000 72%, transparent);
+  background: radial-gradient(ellipse at var(--mood-x, 80%) 35%, var(--mood, transparent), transparent 67%);
+}
+.hero + .section { margin-top: 0; }
+.section.about { background: linear-gradient(180deg, var(--bg), color-mix(in srgb, var(--bg-alt) 82%, var(--bg)) 49%, var(--bg)); --mood: rgb(33 82 109 / .09); --mood-x: 20%; }
+.expertise, .projects, .lab, .contact { background: var(--bg); }
+.expertise { --mood: rgb(31 103 150 / .17); }
+.projects { --mood: rgb(36 97 144 / .14); --mood-x: 67%; }
+.gallery { --mood: rgb(107 115 133 / .075); --mood-x: 38%; }
+.lab { --mood: rgb(0 130 174 / .16); --mood-x: 82%; }
+.blog { --mood: rgb(43 73 114 / .09); }
+.contact { --mood: rgb(13 81 113 / .14); }
+.philosophy { background: linear-gradient(180deg, var(--bg), color-mix(in srgb, var(--bg-alt) 62%, var(--bg)) 46%, var(--bg)); --mood: rgb(48 107 160 / .13); }
+.site-footer { position: relative; background: linear-gradient(180deg, var(--bg), var(--bg-alt)); }
+
+.visual-settings { position: absolute; z-index: 5; top: 8%; right: 3%; color: var(--text); }
+.visual-settings summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 11px; border: 1px solid var(--line); border-radius: 5px; background: var(--header); font: 500 10px/1.25 var(--mono); letter-spacing: .012em; }
+.visual-settings summary::-webkit-details-marker { display: none; }
+.visual-settings summary .icon { width: 15px; height: 15px; color: var(--cyan); }
+.visual-settings[open] summary, .visual-settings summary:hover { border-color: var(--motion-border); }
+.visual-panel { position: absolute; top: calc(100% + 7px); right: 0; min-width: min(165px, 50vw); padding: 11px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 5px; box-shadow: 0 12px 28px rgb(0 0 0 / .32); }
+.visual-panel label { display: block; color: var(--text); margin-bottom: 4px; font: 500 11px/1.6 var(--mono); }
+.visual-panel select { width: 100%; min-height: 44px; color: var(--ink); border: 1px solid var(--line); border-radius: 4px; background: var(--surface); padding-inline: 7px; }
+.visual-settings[open] .visual-panel { animation: panel-in var(--motion-component) var(--motion-ease) both; }
+.visual-settings:has(select:focus-visible) summary { border-color: var(--cyan); }
+@keyframes panel-in { from { opacity: .35; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+
+.site-header { transition: background var(--motion-component), border-color var(--motion-component), box-shadow var(--motion-component); }
+.site-header.is-scrolled { background: color-mix(in srgb, var(--bg) 94%, transparent); box-shadow: 0 6px 26px rgb(0 0 0 / .15); }
+.brand svg { transition: transform var(--motion-component) var(--motion-ease), filter var(--motion-micro); }
+.site-header.is-scrolled .brand svg { transform: scale(.86); }
+.brand:hover svg { transform: translateY(-1px) rotate(-6deg); filter: drop-shadow(0 0 6px color-mix(in srgb, var(--cyan) 58%, transparent)); }
+.nav a::after { content: ''; position: absolute; bottom: 1px; width: 12px; height: 1px; background: var(--cyan); transform: scaleX(0); transition: transform var(--motion-micro) var(--motion-ease); }
+.nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
+.button, .icon-btn, .filter, .text-link { transition: background var(--motion-micro), color var(--motion-micro), border-color var(--motion-micro), box-shadow var(--motion-micro), transform var(--motion-micro) var(--motion-ease); }
+.button:active, .icon-btn:active { scale: .975; }
+.button .icon, .text-link .icon, .card-link .icon { transition: transform var(--motion-micro) var(--motion-ease); }
+.button:hover .icon, .card-link:hover .icon, .text-link:hover .icon { transform: translate(2px,-1px); }
+.button.primary:hover { box-shadow: 0 5px 23px color-mix(in srgb, var(--cyan) 22%, transparent); }
+.text-link { background-image: linear-gradient(currentColor,currentColor); background-size: 0 1px; background-position: left bottom; background-repeat: no-repeat; transition: background-size var(--motion-component) var(--motion-ease); }
+.text-link:hover, .text-link:focus-visible { background-size: 100% 1px; }
+.article-cover { width: 100%; margin-block: 27px 19px; border: 1px solid var(--line); border-radius: 7px; overflow: clip; background: var(--bg-alt); }
+.article-cover img { width: 100%; height: auto; max-height: min(62vh, 580px); object-fit: contain; object-position: center; background: var(--bg); }
+.article-cover figcaption { padding: 10px 14px; color: var(--text); font: 500 12px/1.5 var(--mono); }
+.article-cover .photo-open { width: 100%; }
+.gallery-layout { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 15px; }
+.gallery-layout-label { margin-right: 3px; font: 500 11px/1.5 var(--mono); color: var(--muted); }
+.masonry.exhibition { columns: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 14px; }
+.masonry.exhibition .card { display: flex; flex-direction: column; margin: 0; }
+.masonry.exhibition .card-media { aspect-ratio: 4/3; display: grid; place-items: center; background: var(--surface); }
+.masonry.exhibition .card-media img { width: 100%; height: 100%; object-fit: contain; }
+.masonry.exhibition .card-content { margin-top: auto; }
+.lightbox[open] { animation: lightbox-in 280ms var(--motion-ease) both; }
+.lightbox[open] .lightbox-bar, .lightbox[open] .lightbox-controls { animation: controls-in var(--motion-component) var(--motion-ease) both; }
+.lightbox.is-closing { animation: lightbox-out 250ms var(--motion-ease) both; }
+.lightbox::backdrop { background: transparent; }
+.lightbox-stage img { transform-origin: 50% 50%; }
+@keyframes lightbox-in { from { background-color: rgb(7 11 17 / 0); } to { background-color: #070b11; } }
+@keyframes lightbox-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes controls-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .magnetic.spatial-active { transform: translate(var(--shift-x),var(--shift-y)); }
+  :is(.project-grid,.archive[data-archive-kind='Project'],.masonry) .card, .portrait {
+    --mx: 50%; --my: 50%; --rx: 0deg; --ry: 0deg; --shift-x: 0px; --shift-y: 0px;
+    position: relative; isolation: isolate;
+    transition: transform var(--motion-component) var(--motion-ease), border-color var(--motion-micro), box-shadow var(--motion-component);
+  }
+  :is(.project-grid,.archive[data-archive-kind='Project'],.masonry) .card::after, .portrait::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; z-index: 2;
+    background: radial-gradient(ellipse at var(--mx) var(--my), color-mix(in srgb, var(--cyan) 14%, transparent), transparent 67%);
+    box-shadow: inset 0 0 0 1px var(--motion-border); border-radius: 5px;
+    transition: opacity var(--motion-component);
+  }
+  :is(.project-grid,.archive[data-archive-kind='Project'],.masonry) .card.spatial-active, .portrait.spatial-active {
+    transform: perspective(980px) rotateX(var(--rx)) rotateY(var(--ry));
+    box-shadow: 0 15px 35px color-mix(in srgb, var(--bg) 78%, transparent);
+  }
+  :is(.project-grid,.archive[data-archive-kind='Project'],.masonry) .card.spatial-active::after, .portrait.spatial-active::after { opacity: .72; }
+  :is(.project-grid,.archive[data-archive-kind='Project'],.masonry) .card.spatial-active .card-media img { transform: translate(calc(var(--shift-x) * .58), calc(var(--shift-y) * .58)) scale(1.045); }
+  :is(.project-grid,.archive[data-archive-kind='Project']) .card .card-content { position: relative; transition: transform var(--motion-component) var(--motion-ease); }
+  :is(.project-grid,.archive[data-archive-kind='Project']) .card.spatial-active .card-content { transform: translate(calc(var(--shift-x) * .23),calc(var(--shift-y) * .15)); }
+  .portrait-config img { transition: transform var(--motion-component) var(--motion-ease); }
+  .portrait.spatial-active .portrait-config img { transform: scale(1.025); }
+  .masonry .card .card-meta { transition: color var(--motion-micro); }
+  .masonry .card:is(:hover,:focus-within) .card-meta { color: var(--ink); }
+}
+@media (min-width: 861px) and (prefers-reduced-motion: no-preference) {
+  .project-grid .card-media img { translate: 0 var(--project-image-scroll, 0px); scale: 1.07; }
+}
+
+@media (max-width: 860px) {
+  .nav.is-open { animation: nav-in 315ms var(--motion-ease) both; }
+  .nav a[aria-current]::after { transform-origin: left; }
+  @keyframes nav-in { from { transform: translateY(-7px); clip-path: inset(0 0 80% 0); opacity: .65; } to { transform: none; clip-path: inset(0); opacity: 1; } }
+}
+@media (max-width: 650px) {
+  .visual-settings { top: 8%; right: 4%; }
+  .visual-settings summary { background: color-mix(in srgb, var(--bg) 92%, transparent); }
+  .masonry.exhibition { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+}
+
+@keyframes intro-frame {
+  from { clip-path: inset(0 15% 10% 15%); transform: translateY(8px) scale(.96); opacity: .66; }
+  to { clip-path: inset(-5% -5% -5% -5%); transform: none; opacity: 1; }
+}
+@keyframes intro-ink { from { clip-path: inset(-29% 61% -5% 0); opacity: .75; transform: translateY(7px); } to { clip-path: inset(-29% 0 -5% 0); opacity: 1; transform: none; } }
+@keyframes intro-brief { from { opacity: .72; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes gateway-scan { from { opacity: .68; transform: translateY(0) scaleY(1); } 70% { opacity: .20; } to { opacity: 0; transform: translateY(-7%) scaleY(1.03); } }
+@keyframes gateway-page { from { opacity: .65; transform: translateY(9px) scale(.997); } to { opacity: 1; transform: none; } }
+@keyframes gallery-page { from { opacity: .62; transform: scale(.975); } to { opacity: 1; transform: none; } }
+@keyframes page-out { to { opacity: .20; } }
+@keyframes view-in { from { opacity: .28; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes view-reading { from { opacity: .18; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  html[data-intro='playing'] .hero-visual .core-fallback { animation: intro-frame 1200ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-brand { animation: intro-ink 850ms 230ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-name { animation: intro-ink 910ms 310ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-role { animation: intro-brief 575ms 535ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-slogan { animation: intro-brief 575ms 620ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-intro { animation: intro-brief 600ms 680ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-actions { animation: intro-brief 550ms 790ms var(--motion-ease) both; }
+  html[data-intro='playing'] .hero-grid { animation: intro-brief 1470ms var(--motion-ease) both; }
+  html[data-fallback-motion] main { animation: gateway-page var(--motion-page) var(--motion-ease) both; }
+  html[data-fallback-motion='reading'] main { animation: view-reading 290ms var(--motion-ease) both; }
+  html[data-fallback-motion='gallery'] .article-cover { animation: gallery-page 410ms var(--motion-ease) both; }
+  html[data-fallback-motion='shared'] :is(.post-heading,.article-cover) { animation: gateway-page 395ms var(--motion-ease) both; }
+  html[data-fallback-motion='gateway'] .gateway { animation: gateway-scan 390ms var(--motion-ease) both; }
+  ::view-transition-group(root), ::view-transition-group(namdo-image), ::view-transition-group(namdo-title) { animation-duration: var(--motion-page); animation-timing-function: var(--motion-ease); }
+  ::view-transition-old(root) { animation: page-out 260ms var(--motion-ease) both; }
+  ::view-transition-new(root) { animation: view-in var(--motion-page) var(--motion-ease) both; }
+  html[data-transition='gateway'] .gateway { animation: gateway-scan 390ms var(--motion-ease) both; }
+  html[data-transition='gallery'] ::view-transition-group(namdo-image) { animation-duration: 490ms; }
+  html[data-transition='reading'] ::view-transition-old(root) { animation-duration: 235ms; }
+  html[data-transition='reading'] ::view-transition-new(root) { animation: view-reading 315ms var(--motion-ease) both; }
+}
+.gateway { opacity: 0; position: fixed; z-index: 24; inset: 0; display: grid; place-items: center; color: var(--cyan); pointer-events: none; background: radial-gradient(ellipse at 50% 50%, var(--bg-alt), var(--bg) 70%); }
+.gateway::before { content: ''; position: absolute; width: min(45vw, 540px); height: min(20vh, 180px); border: solid var(--motion-border); border-width: 1px 0; transform: skewX(-12deg); clip-path: polygon(0 0,100% 0,90% 100%,10% 100%); }
+.gateway svg { width: 56px; height: 56px; }
+.gateway > span { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .gateway { display: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+</style></head>
+<body data-mode="preview" data-home="/" data-archive="" data-route="home"><a class="skip" href="#main-content">Đến nội dung chính</a><noscript><style>.visual-settings,.theme-btn{display:none}@media(max-width:860px){.site-header{position:relative}.site-header .nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;gap:0 10px;padding:0;border:0;background:transparent}.header-inner{flex-wrap:wrap}.site-header{height:auto;padding:9px 0}.hero,.archive,.article-wrap{padding-top:25px}.menu-btn{display:none}}</style></noscript>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="/#home" aria-label="NAM.DO — Trang chủ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="34.6" height="34.6" rx="7" stroke="currentColor" stroke-opacity=".43"/><path d="M8 26V10l13 16h4l4-5v-6l-4-5h-4v10" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 10h3m21 11h3" stroke="currentColor"/><circle cx="5" cy="10" r="1" fill="currentColor"/><circle cx="32" cy="21" r="1" fill="currentColor"/></svg><span>NAM<span class="brand-dot">.</span>DO</span></a>
+    <nav class="nav" id="site-nav" aria-label="Điều hướng chính"><a href="/#home">Trang chủ</a><a href="/#about">Giới thiệu</a><a href="/#projects">Dự án</a><a href="/#gallery">Hình ảnh</a><a href="/#lab">Tech Lab</a><a href="/#blog">Blog</a><a href="/#contact">Liên hệ</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-btn" type="button" aria-pressed="false" aria-label="Chuyển sang giao diện sáng"><svg xmlns="http://www.w3.org/2000/svg" class="icon theme-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg><svg xmlns="http://www.w3.org/2000/svg" class="icon theme-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A8.2 8.2 0 0 1 10 4a8.4 8.4 0 1 0 10 10Z"/></svg></button>
+      <a class="icon-btn header-contact" href="/#contact" aria-label="Liên hệ"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     </div>
-    <script src="./acssets/js/app.js"></script>
-</body>
-</html>
+  </div></header>
+<main id="main-content" tabindex="-1"><section id="home" class="hero" data-scene="identity" aria-labelledby="home-title">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap hero-main">
+    <div class="hero-copy">
+      <p class="eyebrow hero-kicker"><span class="signal"></span> HELLO, I'M</p>
+      <h1 id="home-title"><span class="hero-name">ĐỖ NAM</span><span class="hero-brand">NAM.DO</span></h1>
+      <p class="hero-role">Electrical &amp; Automation Engineer.</p>
+      <p class="hero-slogan">Engineering the Future.</p>
+      <p class="hero-intro">Tôi là một kỹ sư điện – tự động hóa, yêu thích công nghệ, lập trình và trí tuệ nhân tạo. Đây là không gian cá nhân nơi tôi chia sẻ những dự án, kiến thức, trải nghiệm và hành trình khám phá công nghệ của mình.</p>
+      <div class="hero-actions">
+        <a class="button primary magnetic" href="#about">Khám phá về tôi <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
+        <a class="button secondary magnetic" href="#projects">Xem dự án <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+      </div>
+    </div>
+    <figure class="hero-visual" data-core-slot="identity">
+      <div class="visual-frame" aria-hidden="true"></div>
+      <img class="core-fallback" src="/assets/engineering-core.svg" alt="" width="760" height="650" decoding="async" />
+      <figcaption><span class="core-mark"></span><span>ENGINEERING CORE<small>EXPLODED ASSEMBLY</small></span></figcaption>
+      <details class="visual-settings" data-visual-settings="true">
+        <summary aria-label="Cài đặt hiệu ứng hình ảnh"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h8m4 0h6M3 17h4m4 0h10"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg> <span data-quality-value="true" aria-live="polite">Auto</span></summary>
+        <div class="visual-panel"><label for="visual-quality">Hiệu ứng 3D</label>
+          <select id="visual-quality" data-quality-select="true">
+            <option value="auto">Auto</option><option value="ultra">Ultra</option><option value="high">High</option>
+            <option value="standard">Standard</option><option value="lite">Lite</option>
+          </select>
+        </div>
+      </details>
+      <span class="core-axis" aria-hidden="true">+Y<br /><i></i> +X</span>
+    </figure>
+  </div>
+  <div class="wrap hero-foot">
+    <a class="scroll-link" href="#about"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-6-6 6 6 6-6"/></svg> <span>CUỘN ĐỂ KHÁM PHÁ</span></a>
+    <span class="hero-disciplines">ELECTRICAL <b>·</b> AUTOMATION <b>·</b> TECHNOLOGY <b>·</b> AI</span>
+    <span class="hero-location"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg> VIỆT NAM</span>
+  </div>
+</section>
+
+<section id="about" class="section about" data-scene="about" aria-labelledby="about-title">
+  <div class="wrap split-about">
+    <div class="portrait">
+      <!-- NAM.DO CONFIG — đặt ảnh trong Blogger Layout hoặc thay khung chờ tại đây. -->
+
+      <div class="portrait-placeholder"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2M2 8V3h5m10 0h5v5m0 8v5h-5m-10 0H2v-5"/></svg><span>Vị trí ảnh chân dung</span></div>
+      <div class="portrait-caption"><span>ĐỖ NAM</span><span>VIỆT NAM</span></div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">GIỚI THIỆU</p>
+      <h2 id="about-title">Beyond the<br />Engineer<span class="period">.</span></h2>
+      <p class="lead">Không chỉ là công việc, mà còn là hành trình khám phá và học hỏi.</p>
+      <!-- NAM.DO CONFIG — nội dung giới thiệu trang chủ. -->
+      <p>Tôi là Đỗ Nam, một kỹ sư điện – tự động hóa với niềm đam mê dành cho kỹ thuật và công nghệ.</p>
+      <p>Tôi quan tâm đến thiết kế hệ thống điện công nghiệp, lập trình điều khiển, phát triển phần mềm và ứng dụng trí tuệ nhân tạo trong công việc.</p>
+      <p>Với tôi, công nghệ không chỉ là công cụ để giải quyết vấn đề, mà còn là phương tiện để khám phá những khả năng mới. Đây là nơi tôi lưu giữ những dự án, trải nghiệm, hình ảnh và kiến thức trong hành trình phát triển bản thân.</p>
+      <a class="text-link" href="/about.html">Trang giới thiệu <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="philosophy" aria-labelledby="philosophy-title">
+  <div class="wrap philosophy-inner">
+    <div><p class="eyebrow">TƯ DUY &amp; PHÁT TRIỂN</p>
+      <!-- NAM.DO CONFIG — thay slogan hoặc chèn trích dẫn đã xác nhận tại đây. -->
+      <h2 id="philosophy-title">Where Engineering<br />Meets <em>Intelligence.</em></h2>
+    </div>
+    <ul class="principles"><li>Continuous Learning</li><li>Engineering Mindset</li><li>Curiosity</li><li>Innovation</li><li>Personal Growth</li></ul>
+  </div>
+</section>
+
+<section id="expertise" class="section expertise" data-scene="engineering" aria-labelledby="expertise-title">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">CHUYÊN MÔN</p><h2 id="expertise-title">My Expertise<span class="period">.</span></h2></div></div>
+    <div class="bento">
+      <article class="discipline wide"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 2-10 12h7l-1 8 10-12h-7l1-8Z"/></svg><h3>Electrical Engineering</h3><p>Thiết kế hệ thống điện công nghiệp, tủ điện điều khiển, sơ đồ nguyên lý và lựa chọn thiết bị.</p></article>
+      <article class="discipline wide"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg><h3>Industrial Automation</h3><p>Lập trình PLC, HMI, SCADA và hệ thống điều khiển quá trình.</p></article>
+      <article class="discipline"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5v10l-10 5-10-5V7l10-5Zm0 10 10-5M12 12 2 7m10 5v10M7 4.5l10 5"/></svg><h3>Digital Engineering</h3><p>EPLAN, AutoCAD và tự động hóa công việc thiết kế kỹ thuật.</p></article>
+      <article class="discipline"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 7 7 7-7m-7 7v7"/><circle cx="4" cy="4" r="2.2"/><circle cx="20" cy="4" r="2.2"/><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="21" r="2"/></svg><h3>Industrial Communication</h3><p>Modbus, Profinet, OPC, Ethernet công nghiệp và Industrial IoT.</p></article>
+      <article class="discipline"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg><h3>Software &amp; Development</h3><p>Ứng dụng web, công cụ kỹ thuật và phần mềm hỗ trợ tự động hóa.</p></article>
+      <article class="discipline"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/><path d="m12 7 2 3 3 2-3 2-2 3-2-3-3-2 3-2 2-3Z"/></svg><h3>Artificial Intelligence</h3><p>Ứng dụng AI, AI Agents và các giải pháp hỗ trợ engineering.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section projects" data-scene="projects" aria-labelledby="projects-title">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">DỰ ÁN</p><h2 id="projects-title">Selected Projects<span class="period">.</span></h2><p>From Ideas to Engineering Solutions.</p></div><a class="text-link" href="/archive-project.html">Tất cả dự án <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="project-grid" data-collection="project"><article class="card" data-labels="[&quot;Project&quot;, &quot;Electrical&quot;, &quot;Panel Design&quot;]" data-title="Bố trí tủ điều khiển"><a class="card-media" aria-label="Bố trí tủ điều khiển" href="/post-panel.html"><img src="/assets/demo-cabinet.svg" alt="Hình minh họa — Bố trí tủ điều khiển" width="960" height="540" loading="lazy" decoding="async" /></a><div class="card-content">
+    <div class="card-meta"><span class="tag">Electrical</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-panel.html">Bố trí tủ điều khiển</a></h3><p>Phác họa vị trí thiết bị và nguyên tắc đi dây trong một tủ điều khiển.</p></div>
+    <a class="card-link" href="/post-panel.html" aria-label="Xem chi tiết — Bố trí tủ điều khiển">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article>
+<article class="card" data-labels="[&quot;Project&quot;, &quot;Automation&quot;, &quot;Industrial IoT&quot;]" data-title="Digital Twin luồng tín hiệu"><a class="card-media" aria-label="Digital Twin luồng tín hiệu" href="/post-twin.html"><img src="/assets/demo-digital-twin.svg" alt="Hình minh họa — Digital Twin luồng tín hiệu" width="960" height="540" loading="lazy" decoding="async" /></a><div class="card-content">
+    <div class="card-meta"><span class="tag">Automation</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-twin.html">Digital Twin luồng tín hiệu</a></h3><p>Minh họa cách nối cảm biến, PLC và lớp hiển thị thành một mô hình quan sát.</p></div>
+    <a class="card-link" href="/post-twin.html" aria-label="Xem chi tiết — Digital Twin luồng tín hiệu">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article></div>
+  </div>
+</section>
+
+<section id="gallery" class="section gallery" data-scene="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">THƯ VIỆN ẢNH</p><h2 id="gallery-title">Moments &amp; Memories<span class="period">.</span></h2></div><a class="text-link" href="/archive-gallery.html">Tất cả album <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="filters" data-filters="gallery" aria-label="Lọc album" hidden="hidden"></div>
+    <div class="masonry" data-collection="gallery"><article class="card" data-labels="[&quot;Gallery&quot;, &quot;Travel&quot;]" data-title="Những đường chân trời"><button type="button" class="card-media" data-gallery-photo="true" aria-label="Mở ảnh bìa Những đường chân trời"><img src="/assets/demo-mountains.webp" alt="Hình minh họa — Những đường chân trời" width="960" height="640" loading="lazy" decoding="async" /></button><div class="card-content">
+    <div class="card-meta"><span class="tag">Travel</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-mountains.html">Những đường chân trời</a></h3></div>
+    <a class="card-link" href="/post-mountains.html" aria-label="Mở album — Những đường chân trời">Mở album <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article>
+<article class="card" data-labels="[&quot;Gallery&quot;, &quot;Memories&quot;]" data-title="Khoảng lặng trong rừng"><button type="button" class="card-media" data-gallery-photo="true" aria-label="Mở ảnh bìa Khoảng lặng trong rừng"><img src="/assets/demo-forest.webp" alt="Hình minh họa — Khoảng lặng trong rừng" width="750" height="1040" loading="lazy" decoding="async" /></button><div class="card-content">
+    <div class="card-meta"><span class="tag">Memories</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-forest.html">Khoảng lặng trong rừng</a></h3></div>
+    <a class="card-link" href="/post-forest.html" aria-label="Mở album — Khoảng lặng trong rừng">Mở album <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article>
+<article class="card" data-labels="[&quot;Gallery&quot;, &quot;Daily Life&quot;]" data-title="Một chiều bên bờ nước"><button type="button" class="card-media" data-gallery-photo="true" aria-label="Mở ảnh bìa Một chiều bên bờ nước"><img src="/assets/demo-coast.webp" alt="Hình minh họa — Một chiều bên bờ nước" width="960" height="622" loading="lazy" decoding="async" /></button><div class="card-content">
+    <div class="card-meta"><span class="tag">Daily Life</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-coast.html">Một chiều bên bờ nước</a></h3></div>
+    <a class="card-link" href="/post-coast.html" aria-label="Mở album — Một chiều bên bờ nước">Mở album <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article></div>
+  </div>
+</section>
+
+<section id="lab" class="section lab" data-scene="lab" aria-labelledby="lab-title">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">NGHIÊN CỨU &amp; THỬ NGHIỆM</p><h2 id="lab-title">NAM.DO — TECH LAB<span class="period">.</span></h2><p>Explore. Experiment. Create.</p></div><a class="text-link" href="/archive-lab.html">Tất cả thử nghiệm <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="lab-list" data-collection="lab"><article class="card" data-labels="[&quot;TechLab&quot;, &quot;Experimental&quot;, &quot;Automation&quot;]" data-title="Nhật ký mô phỏng tín hiệu PLC"><div class="card-content">
+    <div class="card-meta"><span class="tag">Experimental</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-signals.html">Nhật ký mô phỏng tín hiệu PLC</a></h3><p>Khảo sát các tín hiệu tương tự bằng dữ liệu mô phỏng.</p></div>
+    <a class="card-link" href="/post-signals.html" aria-label="Xem chi tiết — Nhật ký mô phỏng tín hiệu PLC">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article>
+<article class="card" data-labels="[&quot;TechLab&quot;, &quot;Concept&quot;, &quot;AI&quot;]" data-title="Trợ lý đọc tài liệu kỹ thuật"><div class="card-content">
+    <div class="card-meta"><span class="tag">Concept</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-assistant.html">Trợ lý đọc tài liệu kỹ thuật</a></h3><p>Phác thảo cách đối chiếu một câu trả lời với tài liệu nguồn.</p></div>
+    <a class="card-link" href="/post-assistant.html" aria-label="Xem chi tiết — Trợ lý đọc tài liệu kỹ thuật">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article></div>
+  </div>
+</section>
+
+<section id="blog" class="section blog" data-scene="blog" aria-labelledby="blog-title">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">BLOG</p><h2 id="blog-title">Thoughts, Knowledge<br />&amp; Technology<span class="period">.</span></h2></div><a class="text-link" href="/archive-all.html">Xem kho bài viết <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <form class="search" method="get" action="/archive-all.html" data-preview-search="true" role="search" aria-label="Tìm bài viết">
+    <input name="q" type="search" aria-label="Từ khóa tìm kiếm" placeholder="Tìm bài viết…" required="required" />
+    <button class="button secondary" type="submit" aria-label="Tìm kiếm"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
+  </form>
+    <div class="blog-grid" data-collection="blog"><article class="card" data-labels="[&quot;Blog&quot;, &quot;Featured&quot;, &quot;Automation&quot;]" data-title="Viết Structured Text dễ đọc"><a class="card-media" aria-label="Viết Structured Text dễ đọc" href="/post-structured-text.html"><img src="/assets/demo-digital-twin.svg" alt="Hình minh họa — Viết Structured Text dễ đọc" width="960" height="540" loading="lazy" decoding="async" /></a><div class="card-content">
+    <div class="card-meta"><span class="tag">Nổi bật</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-structured-text.html">Viết Structured Text dễ đọc</a></h3><p>Ví dụ nhỏ về cách đặt tên biến và viết logic điều khiển rõ ràng.</p></div>
+    <a class="card-link" href="/post-structured-text.html" aria-label="Đọc bài — Viết Structured Text dễ đọc">Đọc bài <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article>
+<article class="card" data-labels="[&quot;Blog&quot;, &quot;Electrical&quot;]" data-title="Ghi chú trước khi vẽ sơ đồ điện"><a class="card-media" aria-label="Ghi chú trước khi vẽ sơ đồ điện" href="/post-design-notes.html"><img src="/assets/demo-cabinet.svg" alt="Hình minh họa — Ghi chú trước khi vẽ sơ đồ điện" width="960" height="540" loading="lazy" decoding="async" /></a><div class="card-content">
+    <div class="card-meta"><span class="tag">Electrical</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-design-notes.html">Ghi chú trước khi vẽ sơ đồ điện</a></h3><p>Từ phạm vi hệ thống đến danh sách tín hiệu và thiết bị.</p></div>
+    <a class="card-link" href="/post-design-notes.html" aria-label="Đọc bài — Ghi chú trước khi vẽ sơ đồ điện">Đọc bài <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article>
+<article class="card" data-labels="[&quot;Blog&quot;, &quot;Personal&quot;]" data-title="Ghi chép để học lại"><a class="card-media" aria-label="Ghi chép để học lại" href="/post-learning.html"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg></a><div class="card-content">
+    <div class="card-meta"><span class="tag">Personal</span><span>Minh họa</span></div><div class="card-title"><h3><a href="/post-learning.html">Ghi chép để học lại</a></h3><p>Một mẫu ghi chép ngắn cho những lần thử nghiệm công nghệ.</p></div>
+    <a class="card-link" href="/post-learning.html" aria-label="Đọc bài — Ghi chép để học lại">Đọc bài <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></article></div>
+  </div>
+</section>
+
+<section id="contact" class="section contact" data-scene="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-inner">
+    <p class="eyebrow">LIÊN HỆ</p>
+    <h2 id="contact-title">Let's Connect<span class="period">.</span></h2>
+    <p class="contact-placeholder">Thông tin liên hệ sẽ được bổ sung tại đây.</p><a class="text-link" href="/contact.html">Trang liên hệ <svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+  </div>
+</section>
+</main><footer class="site-footer"><div class="wrap">
+    <div class="footer-top"><div><a class="brand" href="/#home" aria-label="NAM.DO — Trang chủ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="34.6" height="34.6" rx="7" stroke="currentColor" stroke-opacity=".43"/><path d="M8 26V10l13 16h4l4-5v-6l-4-5h-4v10" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 10h3m21 11h3" stroke="currentColor"/><circle cx="5" cy="10" r="1" fill="currentColor"/><circle cx="32" cy="21" r="1" fill="currentColor"/></svg><span>NAM<span class="brand-dot">.</span>DO</span></a><p>Electrical Engineering · Automation · Technology · AI</p></div><span>Engineering the Future.</span></div>
+    <div class="footer-bottom"><span>© <span data-year="true">2026</span> Đỗ Nam. All rights reserved.</span><strong>Designed &amp; Developed by NAM.DO.</strong></div>
+  </div></footer><dialog class="lightbox" id="lightbox" aria-label="Trình xem ảnh" aria-describedby="lightbox-caption">
+    <div class="lightbox-bar"><span id="lightbox-counter" aria-live="polite"></span><div class="header-actions"><button type="button" class="icon-btn" data-lightbox-zoom="true" aria-label="Phóng to ảnh" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6m-14-11h6m-3-3v6"/></svg></button><button type="button" class="icon-btn" data-lightbox-close="true" aria-label="Đóng ảnh"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div></div>
+    <div class="lightbox-stage"><img alt="" /></div>
+    <div class="lightbox-controls"><button type="button" class="icon-btn" data-lightbox-prev="true" aria-label="Ảnh trước"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12H4m6-6-6 6 6 6"/></svg></button><p id="lightbox-caption"></p><button type="button" class="icon-btn" data-lightbox-next="true" aria-label="Ảnh sau"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div>
+  </dialog><div class="gateway" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="34.6" height="34.6" rx="7" stroke="currentColor" stroke-opacity=".43"/><path d="M8 26V10l13 16h4l4-5v-6l-4-5h-4v10" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 10h3m21 11h3" stroke="currentColor"/><circle cx="5" cy="10" r="1" fill="currentColor"/><circle cx="32" cy="21" r="1" fill="currentColor"/></svg><span>NAM<span class="brand-dot">.</span>DO</span></div><template id="icon-arrow"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></template><template id="icon-diagonal"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></template><template id="icon-digital"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5v10l-10 5-10-5V7l10-5Zm0 10 10-5M12 12 2 7m10 5v10M7 4.5l10 5"/></svg></template><template id="icon-portrait"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2M2 8V3h5m10 0h5v5m0 8v5h-5m-10 0H2v-5"/></svg></template><template id="icon-network"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 7 7 7-7m-7 7v7"/><circle cx="4" cy="4" r="2.2"/><circle cx="20" cy="4" r="2.2"/><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="21" r="2"/></svg></template><template id="icon-code"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg></template><script>
+(() => {
+  'use strict';
+  const $ = (query, root = document) => root.querySelector(query);
+  const $$ = (query, root = document) => [...root.querySelectorAll(query)];
+  const el = (tag, className, value) => {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (value) element.textContent = value;
+    return element;
+  };
+  const pathIcon = name => {
+    const icon = $(`#icon-${name}`);
+    return icon?.content.firstElementChild.cloneNode(true) || el('span');
+  };
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const theme = $('.theme-btn');
+  const root = document.documentElement;
+  function syncTheme() {
+    const light = root.dataset.theme === 'light';
+    theme?.setAttribute('aria-pressed', String(light));
+    theme?.setAttribute('aria-label', light ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng');
+  }
+  syncTheme();
+  theme?.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    try { localStorage.setItem('namdo.theme', root.dataset.theme); } catch { /* Theme still works without storage. */ }
+    syncTheme();
+  });
+  const menu = $('.menu-btn');
+  const nav = $('#site-nav');
+  const setNav = open => {
+    nav?.classList.toggle('is-open', open);
+    menu?.setAttribute('aria-expanded', String(open));
+    menu?.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+  };
+  menu?.addEventListener('click', () => setNav(menu.getAttribute('aria-expanded') !== 'true'));
+  nav?.addEventListener('click', event => { if (event.target.closest('a')) setNav(false); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav?.classList.contains('is-open')) { setNav(false); menu?.focus(); }
+  });
+  matchMedia('(max-width: 860px)').addEventListener('change', () => setNav(false));
+  const year = $('[data-year]');
+  if (year) year.textContent = String(new Date().getFullYear());
+  const hero = $('.hero');
+  if (hero) {
+    const links = $$('.nav a').filter(link => new URL(link.href).hash);
+    const targets = links.map(link => $(new URL(link.href).hash)).filter(Boolean);
+    let ticking = false;
+    function locate() {
+      ticking = false;
+      const current = targets.filter(section => section.getBoundingClientRect().top < innerHeight * .35).at(-1) || hero;
+      links.forEach(link => {
+        if (new URL(link.href).hash === `#${current.id}`) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(locate); } }, { passive: true });
+    locate();
+  }
+
+  const dialog = $('#lightbox');
+  const stage = $('.lightbox-stage', dialog);
+  const photo = $('img', stage);
+  const caption = $('#lightbox-caption');
+  const counter = $('#lightbox-counter');
+  const previous = $('[data-lightbox-prev]');
+  const next = $('[data-lightbox-next]');
+  const zoom = $('[data-lightbox-zoom]');
+  let photos = [], currentPhoto = 0, opener = null, touchStart, zoomAnimation, closeTimer;
+  let photoGeneration = 0;
+  function setZoom(value) {
+    stage.classList.toggle('zoomed', value);
+    zoom.setAttribute('aria-pressed', String(value));
+    zoom.setAttribute('aria-label', value ? 'Thu nhỏ ảnh' : 'Phóng to ảnh');
+    stage.scrollTo(0, 0);
+  }
+  function displayPhoto(index) {
+    zoomAnimation?.cancel();
+    photoGeneration++;
+    currentPhoto = (index + photos.length) % photos.length;
+    const entry = photos[currentPhoto];
+    photo.src = entry.src;
+    photo.alt = entry.alt;
+    caption.textContent = entry.caption || entry.alt;
+    counter.textContent = `${currentPhoto + 1} / ${photos.length}`;
+    previous.disabled = next.disabled = photos.length < 2;
+    setZoom(false);
+  }
+  function openPhoto(entries, index, button) {
+    opener = button;
+    photos = entries;
+    displayPhoto(index);
+    dialog.showModal();
+    $('[data-lightbox-close]').focus();
+    const generation = photoGeneration;
+    const began = performance.now();
+    if (!reduced.matches) photo.decode().then(() => {
+      if (dialog.open && !dialog.classList.contains('is-closing') && generation === photoGeneration && performance.now() - began < 165) transitionPhoto(false);
+    }).catch(() => {});
+  }
+  function transitionPhoto(closing) {
+    const source = $('img', opener || dialog);
+    if (reduced.matches || !source || !source.getBoundingClientRect().width || !photo.naturalWidth || stage.classList.contains('zoomed')) return null;
+    const from = source.getBoundingClientRect();
+    const stageRect = stage.getBoundingClientRect();
+    if (from.bottom < 0 || from.top > innerHeight || !stageRect.width || !stageRect.height) return null;
+    const ratio = Math.min(stageRect.width / photo.naturalWidth, stageRect.height / photo.naturalHeight);
+    const width = photo.naturalWidth * ratio, height = photo.naturalHeight * ratio;
+    const dx = from.left + from.width * .5 - stageRect.left - stageRect.width * .5;
+    const dy = from.top + from.height * .5 - stageRect.top - stageRect.height * .5;
+    const scale = Math.max(.12, Math.min(1, from.width / width, from.height / height));
+    const small = { transform: `translate(${dx}px,${dy}px) scale(${scale})`, opacity: .64 };
+    const large = { transform: 'translate(0,0) scale(1)', opacity: 1 };
+    zoomAnimation?.cancel();
+    zoomAnimation = photo.animate(closing ? [large, small] : [small, large], { duration: closing ? 245 : 405, easing: 'cubic-bezier(.2,.75,.27,1)' });
+    return zoomAnimation;
+  }
+  function closePhoto() {
+    if (!dialog.open || dialog.classList.contains('is-closing')) return;
+    if (reduced.matches) { dialog.close(); return; }
+    dialog.classList.add('is-closing');
+    transitionPhoto(true);
+    closeTimer = setTimeout(() => dialog.close(), 245);
+  }
+  $('[data-lightbox-close]').addEventListener('click', closePhoto);
+  dialog.addEventListener('cancel', event => { event.preventDefault(); closePhoto(); });
+  previous.addEventListener('click', () => displayPhoto(currentPhoto - 1));
+  next.addEventListener('click', () => displayPhoto(currentPhoto + 1));
+  zoom.addEventListener('click', () => setZoom(zoom.getAttribute('aria-pressed') !== 'true'));
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      displayPhoto(currentPhoto + (event.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+  dialog.addEventListener('close', () => {
+    clearTimeout(closeTimer); photoGeneration++;
+    zoomAnimation?.cancel(); dialog.classList.remove('is-closing');
+    photo.removeAttribute('src'); opener?.focus();
+  });
+  stage.addEventListener('touchstart', event => {
+    const touch = event.changedTouches[0];
+    touchStart = event.touches.length === 1 ? [touch.clientX, touch.clientY] : null;
+  }, { passive: true });
+  stage.addEventListener('touchend', event => {
+    if (!touchStart || stage.classList.contains('zoomed') || photos.length < 2) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - touchStart[0], dy = touch.clientY - touchStart[1];
+    if (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.4) displayPhoto(currentPhoto + (dx < 0 ? 1 : -1));
+    touchStart = null;
+  }, { passive: true });
+  stage.addEventListener('touchcancel', () => { touchStart = null; });
+
+  const preview = document.body.dataset.mode === 'preview';
+  const homeURL = new URL(document.body.dataset.home || './index.html', location.href);
+  const labelPath = label => new URL(`search/label/${encodeURIComponent(label)}?max-results=12`, homeURL);
+  const keys = { Project: 'project', Gallery: 'gallery', TechLab: 'lab' };
+  const primary = ['Project', 'Gallery', 'TechLab', 'Blog'];
+  const classify = labels => keys[primary.find(label => labels.includes(label))] || 'blog';
+  const statuses = ['Concept', 'Research', 'Experimental', 'In Development', 'Completed'];
+  const galleryLabels = ['Personal', 'Work & Engineering', 'Daily Life', 'Technology', 'Travel', 'Memories'];
+  const types = { project: 'Dự án', gallery: 'Album', lab: 'Tech Lab', blog: 'Bài viết' };
+  const mediaIcons = { project: 'digital', gallery: 'portrait', lab: 'network', blog: 'code' };
+  const date = new Intl.DateTimeFormat('vi-VN', { dateStyle: 'medium' });
+  function safeURL(value, base, allowFile = false) {
+    if (!value) return '';
+    try {
+      const url = new URL(value, base);
+      return ['https:', 'http:'].includes(url.protocol) || (allowFile && url.protocol === 'file:') ? url.href : '';
+    } catch { return ''; }
+  }
+  function readIndex(index, base) {
+    return $$('[data-index-item]', index).map(item => {
+      const link = $('[data-index-title]', item);
+      const thumb = $('[data-index-image]', item);
+      const labels = $$('[data-index-label]', item).map(node => node.textContent.trim());
+      return {
+        title: link?.textContent.trim(), href: safeURL(link?.getAttribute('href'), base),
+        src: safeURL(thumb?.getAttribute('src'), base), alt: thumb?.alt || '',
+        labels, type: classify(labels), date: $('time', item)?.getAttribute('datetime'),
+        description: $('[data-index-summary]', item)?.textContent.trim()
+      };
+    }).filter(item => item.href && item.title);
+  }
+  const indexCache = new Map();
+  function fetchIndex(url) {
+    if (!indexCache.has(url.href)) indexCache.set(url.href, (async () => {
+      const response = await fetch(url, { credentials: 'same-origin', signal: AbortSignal.timeout(9000) });
+      if (!response.ok || new URL(response.url).origin !== location.origin) throw Error('Blogger index unavailable');
+      const template = el('template');
+      template.innerHTML = await response.text();
+      const index = $('[data-post-index]', template.content);
+      if (!index) throw Error('Blogger index unavailable');
+      const older = safeURL($('[data-older]', index)?.getAttribute('href'), response.url);
+      const next = older && new URL(older).origin === location.origin ? new URL(older) : null;
+      return { items: readIndex(index, response.url), older: next };
+    })());
+    return indexCache.get(url.href);
+  }
+  const distinct = items => [...new Map(items.map(item => [new URL(item.href).pathname, item])).values()];
+  async function collect(url, type, limit, pages = 3) {
+    let items = [];
+    for (let page = 0; url && page < pages && items.length < limit; page++) {
+      const index = await fetchIndex(url);
+      items = distinct([...items, ...index.items.filter(item => item.type === type)]);
+      url = index.older;
+    }
+    return items.slice(0, limit);
+  }
+  function makeCard(item) {
+    const card = el('article', `card ${item.labels.includes('Featured') ? 'featured' : ''}`);
+    card.dataset.labels = JSON.stringify(item.labels);
+    card.dataset.title = item.title;
+    const isGallery = item.type === 'gallery';
+    const isLab = item.type === 'lab';
+    if (!isLab) {
+      const media = el(isGallery && item.src ? 'button' : 'a', 'card-media');
+      if (media.tagName === 'BUTTON') {
+        media.type = 'button';
+        media.dataset.galleryPhoto = '';
+        media.setAttribute('aria-label', `Mở ảnh bìa ${item.title}`);
+      } else {
+        media.href = item.href;
+        media.setAttribute('aria-label', item.title);
+      }
+      if (item.src) {
+        const image = el('img');
+        image.src = item.src;
+        image.alt = item.alt || `Ảnh bìa ${item.title}`;
+        image.loading = 'lazy'; image.decoding = 'async';
+        image.addEventListener('error', () => {
+          image.replaceWith(pathIcon(mediaIcons[item.type]));
+          if (media.tagName === 'BUTTON') {
+            const link = el('a', 'card-media'); link.href = item.href; link.setAttribute('aria-label', item.title);
+            link.append(pathIcon(mediaIcons[item.type])); media.replaceWith(link);
+          }
+        }, { once: true });
+        media.append(image);
+      } else media.append(pathIcon(mediaIcons[item.type]));
+      card.append(media);
+    }
+    const content = el('div', 'card-content');
+    const meta = el('div', 'card-meta');
+    const topic = item.labels.find(label => !primary.includes(label) && label !== 'Featured' && !statuses.includes(label));
+    const tag = isLab ? item.labels.find(label => statuses.includes(label)) : item.labels.includes('Featured') ? 'Nổi bật' : topic;
+    meta.append(el('span', 'tag', tag || types[item.type]));
+    const time = item.date ? new Date(item.date) : null;
+    if (time && Number.isFinite(time.valueOf())) {
+      const stamp = el('time', '', date.format(time)); stamp.dateTime = item.date; meta.append(stamp);
+    }
+    const title = el('div', 'card-title');
+    const heading = el('h3');
+    const name = el('a', '', item.title); name.href = item.href; heading.append(name); title.append(heading);
+    if (item.description && !isGallery) title.append(el('p', '', item.description));
+    const link = el('a', 'card-link', isGallery ? 'Mở album' : isLab || item.type === 'project' ? 'Xem chi tiết' : 'Đọc bài');
+    link.href = item.href;
+    link.setAttribute('aria-label', `${link.textContent} — ${item.title}`);
+    link.append(pathIcon('diagonal'));
+    content.append(meta, title, link);
+    card.append(content);
+    return card;
+  }
+  function configureGallery(container) {
+    if (!container) return;
+    const filters = $('[data-filters="gallery"]', container.parentElement);
+    const cards = $$('.card', container);
+    const labels = card => JSON.parse(card.dataset.labels || '[]');
+    const available = galleryLabels.filter(label => cards.some(card => labels(card).includes(label)));
+    if (filters) {
+      filters.hidden = !available.length;
+      filters.replaceChildren(...['Tất cả', ...available].map((label, i) => {
+        const button = el('button', 'filter', label);
+        button.type = 'button'; button.setAttribute('aria-pressed', String(i === 0));
+        button.addEventListener('click', () => {
+          $$('button', filters).forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+          cards.forEach(card => { card.hidden = card.dataset.previewHidden === 'true' || (i !== 0 && !labels(card).includes(label)); });
+        });
+        return button;
+      }));
+    }
+    if (cards.length) {
+      const view = el('div', 'gallery-layout');
+      view.setAttribute('role', 'group'); view.setAttribute('aria-label', 'Bố cục thư viện ảnh');
+      view.append(el('span', 'gallery-layout-label', 'Bố cục'));
+      const buttons = ['Masonry', 'Triển lãm'].map(title => {
+        const button = el('button', 'filter', title); button.type = 'button'; view.append(button); return button;
+      });
+      function arrange(exhibition, interaction = false) {
+        container.classList.toggle('exhibition', exhibition);
+        buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(exhibition === Boolean(index))));
+        if (interaction && !reduced.matches) container.animate([{ opacity: .63, transform: 'translateY(5px)' }, { opacity: 1, transform: 'none' }], { duration: 290, easing: 'cubic-bezier(.2,.75,.27,1)' });
+      }
+      let exhibition = false;
+      try { exhibition = localStorage.getItem('namdo.gallery') === 'exhibition'; } catch { /* Use Masonry by default. */ }
+      arrange(exhibition);
+      buttons.forEach((button, index) => button.addEventListener('click', () => {
+        if (button.getAttribute('aria-pressed') === 'true') return;
+        arrange(Boolean(index), true);
+        try { localStorage.setItem('namdo.gallery', index ? 'exhibition' : 'masonry'); } catch { /* Preserve this page's selection. */ }
+      }));
+      container.before(view);
+    }
+    container.addEventListener('click', event => {
+      const clicked = event.target.closest('[data-gallery-photo]');
+      if (!clicked) return;
+      const buttons = $$('.card:not([hidden]) [data-gallery-photo]', container);
+      const entries = buttons.map(button => {
+        const image = $('img', button);
+        return { src: image.currentSrc || image.src, alt: image.alt, caption: button.closest('.card').dataset.title };
+      });
+      openPhoto(entries, buttons.indexOf(clicked), clicked);
+    });
+  }
+  async function fillCollections() {
+    if (preview) { configureGallery($('[data-collection="gallery"]')); return; }
+    const requests = {
+      project: () => collect(labelPath('Project'), 'project', 4),
+      gallery: () => collect(labelPath('Gallery'), 'gallery', 9),
+      lab: () => collect(labelPath('TechLab'), 'lab', 5),
+      blog: async () => {
+        const [featured, latest] = await Promise.allSettled([
+          collect(labelPath('Featured'), 'blog', 2, 1),
+          collect(new URL('search?max-results=12', homeURL), 'blog', 6, 4)
+        ]);
+        if (latest.status === 'rejected' && featured.status === 'rejected') throw latest.reason;
+        return distinct([...(featured.value || []), ...(latest.value || [])]).slice(0, 6);
+      }
+    };
+    await Promise.all($$('[data-collection]').map(async container => {
+      const type = container.dataset.collection;
+      container.setAttribute('aria-busy', 'true');
+      try {
+        const items = await requests[type]();
+        if (items.length) container.replaceChildren(...items.map(makeCard));
+      } catch {
+        container.replaceChildren(el('p', 'empty', 'Chưa tải được danh sách. Anh có thể mở kho nội dung từ liên kết phía trên.'));
+      } finally {
+        container.removeAttribute('aria-busy');
+        if (type === 'gallery') configureGallery(container);
+        document.dispatchEvent(new Event('namdo:content'));
+      }
+    }));
+  }
+  const archive = $('[data-post-index]');
+  if (archive?.dataset.archiveKind === 'Gallery') {
+    const mosaic = $('.archive-grid', archive);
+    if (mosaic) {
+      mosaic.classList.add('masonry'); mosaic.classList.remove('archive-grid');
+      if (!preview) mosaic.replaceChildren(...readIndex(archive, location.href).map(makeCard), ...$$('.empty', mosaic));
+      configureGallery(mosaic);
+    }
+  }
+  if (preview) {
+    const search = $('[data-preview-search]');
+    const archiveMode = document.body.dataset.archive;
+    if (search) search.addEventListener('submit', event => {
+      event.preventDefault();
+      const nextURL = new URL(search.action, location.href);
+      nextURL.searchParams.set('q', $('input', search).value.trim());
+      location.href = nextURL.href;
+    });
+    if (archiveMode) {
+      const url = new URL(location.href);
+      const q = url.searchParams.get('q') || '';
+      const topic = url.searchParams.get('topic') || '';
+      const list = $('.archive-grid, .masonry', archive);
+      const input = $('.search input');
+      if (input) input.value = q;
+      if (q || topic) $('.archive h1').textContent = q ? `Tìm kiếm — ${q}` : topic;
+      const cards = $$('.card', list);
+      const matches = cards.filter(card => (!q || `${card.textContent} ${card.dataset.labels}`.toLocaleLowerCase('vi').includes(q.toLocaleLowerCase('vi')))
+        && (!topic || JSON.parse(card.dataset.labels || '[]').includes(topic)));
+      const perPage = 6;
+      const pages = Math.max(1, Math.ceil(matches.length / perPage));
+      const page = Math.min(pages, Math.max(1, Number.parseInt(url.searchParams.get('page'), 10) || 1));
+      const visibleCards = matches.slice((page - 1) * perPage, page * perPage);
+      cards.forEach(card => {
+        card.hidden = !visibleCards.includes(card);
+        card.dataset.previewHidden = String(card.hidden);
+      });
+      if (!matches.length) list.append(el('p', 'empty', 'Không tìm thấy bài viết phù hợp.'));
+      const pager = $('[data-preview-pager]');
+      if (pages > 1) {
+        const navLink = (text, number, rel) => {
+          const link = el('a', 'button secondary', text);
+          const destination = new URL(url); destination.searchParams.set('page', String(number));
+          link.href = destination.href; link.rel = rel;
+          return link;
+        };
+        if (page > 1) pager.append(navLink('Mới hơn', page - 1, 'prev'));
+        pager.append(el('span', '', `Trang ${page} / ${pages}`));
+        if (page < pages) pager.append(navLink('Cũ hơn', page + 1, 'next'));
+        pager.hidden = false;
+      }
+    }
+  }
+
+  const article = $('.article-body');
+  if (article) {
+    const codeSets = {
+      scl: 'AND ARRAY BEGIN BOOL CASE DINT DO ELSE ELSIF END_CASE END_FOR END_FUNCTION END_FUNCTION_BLOCK END_IF END_VAR END_WHILE FALSE FOR FUNCTION FUNCTION_BLOCK IF INT MOD NOT OF OR REAL RETURN THEN TO TRUE VAR VAR_INPUT VAR_OUTPUT WHILE XOR',
+      python: 'and as async await break class continue def elif else except False for from if import in is lambda None not or pass raise return True try while with yield',
+      javascript: 'async await break case class const continue else export false for function if import let new null return switch this throw true try typeof undefined var while yield',
+      sql: 'AND AS BY CASE CREATE DELETE DISTINCT ELSE END FROM GROUP HAVING IN INSERT INTO IS JOIN LIMIT NOT NULL ON OR ORDER SELECT TABLE THEN UNION UPDATE VALUES WHEN WHERE',
+      css: 'absolute auto block border color display fixed flex font grid height inline margin none padding position relative repeat static width',
+      html: 'doctype'
+    };
+    const languages = { st: 'scl', 'structured-text': 'scl', js: 'javascript', py: 'python', xml: 'html', markup: 'html' };
+    $$('pre code', article).forEach(code => {
+      const language = code.className.match(/\blang(?:uage)?-([\w-]+)/)?.[1]?.toLowerCase();
+      const name = languages[language] || language;
+      if (!codeSets[name] || code.children.length) return;
+      const source = code.textContent;
+      const set = new Set(codeSets[name].toLowerCase().split(' '));
+      const pattern = /<!--[\s\S]*?-->|\/\*[\s\S]*?\*\/|\(\*[\s\S]*?\*\)|\/\/[^\r\n]*|(?:#|--)[^\r\n]*|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|<\/?[a-z][\w-]*|\b\d+(?:\.\d+)?\b|\b[A-Z_]\w*/gi;
+      const fragment = document.createDocumentFragment();
+      let start = 0;
+      for (const match of source.matchAll(pattern)) {
+        const token = match[0];
+        fragment.append(source.slice(start, match.index));
+        const comment = /^(?:<!--|\/\/|\/\*|\(\*|--)/.test(token) || (name === 'python' && token.startsWith('#'));
+        const kind = comment ? 'comment' : /^</.test(token) ? 'tag' : /^["'`\d]/.test(token) ? 'value' : set.has(token.toLowerCase()) ? 'keyword' : '';
+        fragment.append(kind ? el('span', `tok-${kind}`, token) : token);
+        start = match.index + token.length;
+      }
+      fragment.append(source.slice(start));
+      code.replaceChildren(fragment);
+    });
+    $$('table', article).forEach(table => {
+      if (table.closest('.table-scroll')) return;
+      const wrapper = el('div', 'table-scroll');
+      wrapper.tabIndex = 0;
+      wrapper.setAttribute('role', 'region');
+      wrapper.setAttribute('aria-label', $('caption', table)?.textContent || 'Bảng dữ liệu');
+      table.before(wrapper); wrapper.append(table);
+    });
+    const toc = $('.article-toc');
+    const headings = $$('h2, h3', article);
+    if (toc && headings.length >= 3) {
+      const entries = headings.map((heading, index) => {
+        if (!heading.id) heading.id = `noi-dung-${index + 1}`;
+        const li = el('li', heading.tagName === 'H3' ? 'toc-sub' : '');
+        const a = el('a', '', heading.textContent.trim()); a.href = `#${encodeURIComponent(heading.id)}`;
+        li.append(a); return li;
+      });
+      $('ol', toc).append(...entries);
+      toc.hidden = false;
+    }
+    const articleImages = $$('img', article);
+    const images = articleImages.map(img => {
+      img.loading = 'lazy'; img.decoding = 'async';
+      const anchor = img.closest('a');
+      const candidate = anchor?.getAttribute('href') || '';
+      const target = /blogger\.googleusercontent\.com|\.blogspot\.com|\.(?:jpe?g|webp|png|avif)(?:$|[?#])/i.test(candidate) ? candidate : img.getAttribute('src');
+      const src = safeURL(target, location.href, preview);
+      if (!src || (anchor && target !== candidate)) return null;
+      const button = el('button', 'photo-open'); button.type = 'button';
+      const text = $('figcaption', img.closest('figure') || img.parentElement)?.textContent.trim() || img.alt;
+      button.setAttribute('aria-label', text ? `Mở ảnh — ${text}` : 'Mở ảnh');
+      (anchor || img).replaceWith(button); button.append(img);
+      return { button, src, alt: img.alt, caption: text };
+    }).filter(Boolean);
+    images.forEach((image, i) => image.button.addEventListener('click', () => openPhoto(images, i, image.button)));
+
+    const related = $('.related');
+    if (related && !preview) {
+      const labels = $$('.post-labels a').map(node => node.textContent.trim());
+      const type = classify(labels);
+      const mainLabel = primary.find(label => labels.includes(label));
+      const topics = labels.filter(label => !primary.includes(label) && label !== 'Featured' && !statuses.includes(label));
+      const source = topics[0] || mainLabel;
+      if (source && location.origin === homeURL.origin) fetchIndex(labelPath(source)).then(index => {
+        const relevant = index.items.filter(item => item.type === type && new URL(item.href).pathname !== location.pathname).slice(0, 4);
+        if (!relevant.length) return;
+        $('ul', related).replaceChildren(...relevant.map(item => {
+          const li = el('li'); const link = el('a', '', item.title); link.href = item.href; li.append(link); return li;
+        }));
+        related.hidden = false;
+      }).catch(() => {});
+    }
+  }
+
+  fillCollections();
+})();
+
+</script><script>
+(() => {
+  'use strict';
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const hover = matchMedia('(hover: hover) and (pointer: fine)');
+  const hero = document.querySelector('.hero');
+  const route = document.body.dataset.route || (hero ? 'home' : 'archive');
+  const session = {
+    get(key) { try { return sessionStorage.getItem(key); } catch { return null; } },
+    set(key, value) { try { sessionStorage.setItem(key, value); } catch { /* Native navigation remains available. */ } },
+    remove(key) { try { sessionStorage.removeItem(key); } catch { /* Storage can be blocked. */ } }
+  };
+  const timing = { ease: 'cubic-bezier(.2,.75,.27,1)', intro: 1580, micro: 180, card: 380, page: 430 };
+  const effects = new Set();
+  function animate(element, frames, options) {
+    if (!element || reduced.matches || !element.animate) return null;
+    const animation = element.animate(frames, { easing: timing.ease, fill: 'backwards', ...options });
+    effects.add(animation);
+    animation.finished.catch(() => {}).finally(() => effects.delete(animation));
+    return animation;
+  }
+
+  function intro() {
+    const navType = performance.getEntriesByType('navigation')[0]?.type;
+    if (!hero || reduced.matches || location.hash && location.hash !== '#home' || scrollY > 40 || navType === 'back_forward' || session.get('namdo.intro.v2')) return;
+    session.set('namdo.intro.v2', 'played');
+    const started = performance.now();
+    const input = new AbortController();
+    let done = false;
+    root.dataset.intro = 'playing';
+    function finish() {
+      if (done) return;
+      done = true; root.dataset.intro = 'played'; input.abort();
+    }
+    window.namdoIntro = { progress(now) { return done ? 1 : Math.min(1, (now - started) / timing.intro); }, finish };
+    for (const type of ['pointerdown', 'wheel', 'touchstart', 'keydown', 'pagehide']) {
+      addEventListener(type, finish, { once: true, passive: true, signal: input.signal });
+    }
+    setTimeout(finish, timing.intro);
+  }
+  intro();
+
+  // Augment the article using its existing media. Albums keep their original lightbox entry and caption.
+  function prepareArticleCover() {
+    if (route !== 'article') return;
+    const shell = document.querySelector('.post-shell');
+    const heading = shell?.querySelector('.post-heading');
+    const content = shell?.querySelector('.article-body');
+    const image = content?.querySelector('img');
+    if (!image || !heading) return;
+    const wrapper = image.closest('figure, .separator');
+    const labels = [...shell.querySelectorAll('.post-labels a')].map(link => link.textContent.trim());
+    const gallery = shell.dataset.postType === 'gallery' || labels.includes('Gallery');
+    if (gallery && wrapper && wrapper.parentElement === content) {
+      wrapper.classList.add('article-cover');
+      image.loading = 'eager';
+      image.setAttribute('fetchpriority', 'high');
+      heading.after(wrapper);
+      return;
+    }
+    const cover = image.cloneNode(false);
+    cover.removeAttribute('style');
+    cover.removeAttribute('id');
+    cover.loading = 'eager'; cover.decoding = 'async';
+    cover.setAttribute('fetchpriority', 'high');
+    const frame = document.createElement('figure');
+    frame.className = 'article-cover';
+    frame.append(cover);
+    cover.addEventListener('error', () => frame.remove(), { once: true });
+    heading.after(frame);
+  }
+  prepareArticleCover();
+
+  function local(url) {
+    if (!url) return null;
+    try {
+      const parsed = new URL(url, location.href);
+      return parsed.protocol === 'file:' && location.protocol === 'file:' || ['http:', 'https:'].includes(parsed.protocol) && parsed.origin === location.origin ? parsed : null;
+    } catch { return null; }
+  }
+  const routePath = url => local(url)?.pathname.replace(/\/$/, '') || '';
+  const postPath = url => /\/(?:post-[^/]+\.html|\d{4}\/\d{2}\/[^/]+\.html)$/.test(routePath(url));
+  function findCard(url) {
+    const key = routePath(url);
+    if (!key) return null;
+    return [...document.querySelectorAll('.card:not([hidden])')].find(card => [...card.querySelectorAll('h3 a, .card-link, a.card-media')].some(a => routePath(a.href) === key));
+  }
+  function outgoingTarget(url, traverse = false) {
+    const card = findCard(url);
+    if (card) return { image: card.querySelector('.card-media img'), title: card.querySelector('h3'), mode: card.closest('.masonry') ? 'gallery' : 'shared' };
+    if (traverse && route === 'article' && !postPath(url)) return articleTarget();
+    return null;
+  }
+  function articleTarget() {
+    const cover = document.querySelector('.article-cover');
+    const isGallery = document.querySelector('.post-shell')?.dataset.postType === 'gallery' || [...document.querySelectorAll('.post-labels a')].some(a => a.textContent.trim() === 'Gallery');
+    return { image: cover?.querySelector('img'), title: document.querySelector('.post-heading h1'), mode: isGallery ? 'gallery' : 'shared' };
+  }
+  function styleTransition(transition, target) {
+    if (!target) return;
+    const marked = [];
+    for (const [node, name] of [[target.image, 'namdo-image'], [target.title, 'namdo-title']]) {
+      if (!node?.isConnected || !node.getBoundingClientRect().width) continue;
+      const earlier = node.style.viewTransitionName;
+      node.style.viewTransitionName = name;
+      marked.push([node, earlier]);
+    }
+    transition.finished.catch(() => {}).then(() => marked.forEach(([node, earlier]) => { node.style.viewTransitionName = earlier; }));
+  }
+  function routeMotion(from, to, target) {
+    if (postPath(from) && postPath(to)) return 'reading';
+    if (target) return target.mode;
+    return 'gateway';
+  }
+  function applyPageMotion(kind, native) {
+    root.dataset.pageAnimation = kind;
+    root.dataset.pageEngine = native ? 'native' : 'css';
+    if (native) root.dataset.transition = kind;
+    else {
+      root.dataset.fallbackMotion = kind;
+      setTimeout(() => { if (root.dataset.fallbackMotion === kind) delete root.dataset.fallbackMotion; }, timing.page + 100);
+    }
+  }
+
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0 || reduced.matches) return;
+    const link = event.target.closest?.('a[href]');
+    if (!link || link.target && link.target !== '_self' || link.hasAttribute('download')) return;
+    const to = local(link.href);
+    if (!to || to.pathname === location.pathname && to.search === location.search) return;
+    const target = outgoingTarget(to.href);
+    session.set('namdo.nav.v2', JSON.stringify({ to: to.href, from: location.href, kind: routeMotion(location.href, to.href, target), at: Date.now() }));
+  });
+  addEventListener('pageswap', event => {
+    const transition = event.viewTransition;
+    const to = event.activation?.entry?.url;
+    if (!transition) return;
+    if (reduced.matches) { transition.skipTransition(); return; }
+    const target = outgoingTarget(to, event.activation?.navigationType === 'traverse');
+    const kind = routeMotion(location.href, to, target);
+    if (kind !== 'reading') styleTransition(transition, target);
+  });
+  let revealed = false;
+  function fallback(from) {
+    let saved;
+    try { saved = JSON.parse(session.get('namdo.nav.v2') || 'null'); } catch { /* Ignore stale transition hints. */ }
+    session.remove('namdo.nav.v2');
+    if (reduced.matches) return;
+    if (saved && Date.now() - saved.at < 12000 && routePath(saved.to) === routePath(location.href)) applyPageMotion(saved.kind, false);
+    else if (routePath(from) && routePath(from) !== routePath(location.href)) {
+      applyPageMotion(routeMotion(from, location.href, route === 'article' ? articleTarget() : null), false);
+    }
+  }
+  addEventListener('pagereveal', event => {
+    revealed = true;
+    const transition = event.viewTransition;
+    const activation = window.navigation?.activation;
+    const from = activation?.from?.url;
+    if (!transition) { fallback(from || document.referrer); return; }
+    session.remove('namdo.nav.v2');
+    if (reduced.matches) { transition.skipTransition(); return; }
+    const candidate = route === 'article' ? articleTarget() : activation?.navigationType === 'traverse' ? (() => {
+      const card = findCard(from);
+      return card && { image: card.querySelector('.card-media img'), title: card.querySelector('h3'), mode: card.closest('.masonry') ? 'gallery' : 'shared' };
+    })() : null;
+    const kind = routeMotion(from, location.href, candidate);
+    applyPageMotion(kind, true);
+    if (kind !== 'reading') styleTransition(transition, candidate);
+    transition.finished.catch(() => {}).then(() => { delete root.dataset.transition; });
+  });
+  addEventListener('pageshow', event => {
+    if (!('onpagereveal' in window) || !revealed && location.protocol === 'file:') fallback(document.referrer);
+    if (event.persisted) window.namdoIntro?.finish();
+  });
+
+  const header = document.querySelector('.site-header');
+  let queued = false;
+  function updateHeader() {
+    queued = false;
+    header?.classList.toggle('is-scrolled', scrollY > 44);
+  }
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(updateHeader); } }, { passive: true });
+  updateHeader();
+
+  const selector = '.magnetic,.project-grid .card,.archive[data-archive-kind="Project"] .card,.masonry .card,.portrait';
+  function clearTilt(node) {
+    if (!node) return;
+    node.classList.remove('spatial-active');
+    ['--mx', '--my', '--rx', '--ry', '--shift-x', '--shift-y'].forEach(key => node.style.removeProperty(key));
+  }
+  let tilted = null;
+  document.addEventListener('pointermove', event => {
+    if (!hover.matches || reduced.matches || event.pointerType !== 'mouse') return;
+    const node = event.target.closest?.(selector);
+    if (tilted && tilted !== node) clearTilt(tilted);
+    tilted = node;
+    if (!node || event.buttons) { clearTilt(node); return; }
+    const bounds = node.getBoundingClientRect();
+    const x = Math.max(-.5, Math.min(.5, (event.clientX - bounds.left) / bounds.width - .5));
+    const y = Math.max(-.5, Math.min(.5, (event.clientY - bounds.top) / bounds.height - .5));
+    node.style.setProperty('--mx', `${50 + x * 100}%`); node.style.setProperty('--my', `${50 + y * 100}%`);
+    node.style.setProperty('--rx', `${-5.8 * y}deg`); node.style.setProperty('--ry', `${7.6 * x}deg`);
+    node.style.setProperty('--shift-x', `${x * 11}px`); node.style.setProperty('--shift-y', `${y * 9}px`);
+    node.classList.add('spatial-active');
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { clearTilt(tilted); tilted = null; });
+  addEventListener('blur', () => { clearTilt(tilted); tilted = null; });
+
+  // Section types use different entrances. Newly published cards can arrive after the page.
+  const seen = new WeakSet();
+  const scroller = hero && 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      const node = entry.target;
+      scroller.unobserve(node);
+      if (reduced.matches) continue;
+      const card = node.matches('.card, .discipline');
+      const section = node.closest('section');
+      if (node.classList.contains('portrait')) {
+        animate(node, [{ clipPath: 'inset(0 9% 17% 0 round 6px)', transform: 'translate3d(-18px,15px,0) scale(.978)', opacity: .57 },
+          { clipPath: 'inset(0 0 0 0 round 6px)', transform: 'translate3d(0,0,0) scale(1)', opacity: 1 }], { duration: 710 });
+      } else if (card) {
+        const gallery = section?.id === 'gallery';
+        const project = section?.id === 'projects';
+        const siblings = [...node.parentElement.children].filter(sibling => !sibling.hidden);
+        const delay = Math.min(siblings.indexOf(node) * 44, 216);
+        if (project || gallery) {
+          const image = node.querySelector('.card-media img');
+          animate(image, [{ clipPath: project ? 'inset(0 0 28% 0)' : 'inset(5% 4% 5% 4%)', opacity: .62 },
+            { clipPath: 'inset(0 0 0 0)', opacity: 1 }], { duration: project ? 620 : 490, delay });
+        }
+        animate(node, [{ translate: project ? '0 26px' : gallery ? '0 18px' : '0 13px', opacity: gallery ? .67 : .71 },
+          { translate: '0 0', opacity: 1 }], { duration: timing.card + (project ? 100 : 30), delay });
+      } else {
+        const transform = node.closest('.about-copy') ? 'translateX(18px)' : 'translateY(13px)';
+        // Slight opacity change keeps text readable while the section moves into focus.
+        animate(node, [{ transform, opacity: .76 }, { transform: 'none', opacity: 1 }], { duration: 520 });
+      }
+    }
+  }, { threshold: .15, rootMargin: '0px 0px -35px' }) : null;
+  function collectNewNodes() {
+    if (!scroller) return;
+    document.querySelectorAll('.portrait,.about-copy > *, .section-head,.discipline,.section .card').forEach(node => {
+      if (seen.has(node)) return;
+      seen.add(node); scroller.observe(node);
+    });
+  }
+  collectNewNodes();
+  document.addEventListener('namdo:content', collectNewNodes);
+
+  const registerScrollDesign = () => {
+    if (!hero || !window.gsap || !window.ScrollTrigger) return;
+    const { gsap, ScrollTrigger } = window;
+    gsap.registerPlugin(ScrollTrigger);
+    const design = gsap.matchMedia();
+    design.add('(min-width: 861px) and (prefers-reduced-motion: no-preference)', () => {
+      gsap.fromTo('.hero-grid', { '--horizon': '38%' }, { '--horizon': '70%', ease: 'none',
+        scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: .45 } });
+      gsap.fromTo('.project-grid', { '--project-image-scroll': '-12px' }, { '--project-image-scroll': '12px', ease: 'none',
+        scrollTrigger: { trigger: '#projects', start: 'top bottom', end: 'bottom top', scrub: .65 } });
+      const reconfigure = () => ScrollTrigger.refresh();
+      document.addEventListener('namdo:content', reconfigure);
+      return () => document.removeEventListener('namdo:content', reconfigure);
+    });
+    addEventListener('pagehide', event => { if (!event.persisted) design.revert(); }, { once: true });
+  };
+  if (window.ScrollTrigger) registerScrollDesign();
+  else addEventListener('namdo:motion', registerScrollDesign, { once: true });
+  reduced.addEventListener('change', event => {
+    if (!event.matches) return;
+    window.namdoIntro?.finish();
+    effects.forEach(animation => animation.cancel());
+    clearTilt(tilted); tilted = null;
+  });
+  addEventListener('pagehide', () => { effects.forEach(animation => animation.cancel()); clearTilt(tilted); tilted = null; });
+})();
+
+</script><script>
+if (location.protocol === 'file:') {
+  window.namdoPreviewLoadThree = () => new Promise((resolve, reject) => {
+    const tag = document.createElement('script');
+    tag.src = '/assets/vendor/three-file.js';
+    tag.onerror = reject;
+    tag.onload = () => {
+      const url = URL.createObjectURL(new Blob([window.namdoThreeSource], { type: 'text/javascript' }));
+      delete window.namdoThreeSource;
+      import(url).then(resolve, reject).finally(() => URL.revokeObjectURL(url));
+    };
+    document.head.append(tag);
+  });
+} else document.body.dataset.three = new URL('/assets/vendor/three.module.min.js', location.href).href;
+</script><script>
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const load = url => new Promise((resolve, reject) => {
+    const tag = document.createElement('script');
+    tag.src = url; tag.onload = resolve; tag.onerror = reject; document.head.append(tag);
+  });
+  load("/assets/vendor/gsap.min.js").then(() => load("/assets/vendor/ScrollTrigger.min.js")).then(() => dispatchEvent(new Event('namdo:motion'))).catch(() => {});
+})();
+</script><script>
+(() => {
+/* Engineering Core geometry, materials and batched world details. */
+function buildEngineeringWorld(T, scene) {
+  const assembly = new T.Group();
+  const rig = new T.Group();
+  const orbit = new T.Group();
+  assembly.add(rig, orbit);
+  scene.add(assembly);
+  const vector = (x, y, z) => new T.Vector3(x, y, z);
+  const unit = new T.BoxGeometry(1, 1, 1);
+  const soft = new T.PlaneGeometry(1, 1);
+  const meshState = new T.Object3D();
+  const metal = (color, roughness, metalness, emissive = 0x000000) => new T.MeshStandardMaterial({
+    color, roughness, metalness, emissive, emissiveIntensity: .45
+  });
+  const base = metal(0x142631, .37, .78);
+  const titanium = metal(0x496071, .28, .84);
+  const pcb = metal(0x16354a, .56, .58);
+  const dark = metal(0x0b1422, .36, .56);
+  const pin = metal(0x768c9b, .31, .82);
+  const live = metal(0x1875ad, .28, .48, 0x176bbd);
+  const die = new T.MeshBasicMaterial({ color: 0x89eaff, toneMapped: false });
+  const chipGlass = new T.MeshPhysicalMaterial({ color: 0x11283c, metalness: .28, roughness: .16,
+    clearcoat: .9, clearcoatRoughness: .18, transparent: true, opacity: .77, depthWrite: false });
+  const outlines = new T.LineBasicMaterial({ color: 0x6a93b3, transparent: true, opacity: .57, depthWrite: false });
+  const tracesMat = new T.LineBasicMaterial({ color: 0x319ec1, transparent: true, opacity: .46, depthWrite: false });
+  const ring = new T.LineBasicMaterial({ color: 0x448bab, transparent: true, opacity: .46, depthWrite: false });
+  const cold = new T.LineBasicMaterial({ color: 0x77ddff, transparent: true, opacity: .66, depthWrite: false });
+  const pointsMaterial = new T.PointsMaterial({ color: 0x81dbff, size: .058, transparent: true, opacity: .85, depthWrite: false });
+  const glass = new T.ShaderMaterial({
+    transparent: true, depthWrite: false, side: T.DoubleSide,
+    uniforms: { time: { value: 0 }, power: { value: .38 }, hue: { value: new T.Color(0x39a6da) } },
+    vertexShader: `varying vec2 uvLocal; varying vec3 n; varying vec3 eye;
+      void main(){ uvLocal=uv; vec4 p=modelViewMatrix*vec4(position,1.); n=normalize(normalMatrix*normal); eye=normalize(-p.xyz); gl_Position=projectionMatrix*p; }`,
+    fragmentShader: `varying vec2 uvLocal; varying vec3 n; varying vec3 eye; uniform float time, power; uniform vec3 hue;
+      void main(){ vec2 p=abs(uvLocal-.5); float edge=smoothstep(.47,.5,max(p.x,p.y));
+        float rim=pow(1.-abs(dot(n,eye)),2.); float sweep=exp(-40.*abs(uvLocal.y-fract(time*.15)));
+        float lines=smoothstep(.88,.99,fract(uvLocal.y*24.));
+        gl_FragColor=vec4(hue, power*(.09+edge*.55+rim*.17+sweep*.45+lines*.06)); }`
+  });
+  const halo = new T.ShaderMaterial({
+    transparent: true, depthWrite: false, side: T.DoubleSide, blending: T.AdditiveBlending,
+    uniforms: { color: { value: new T.Color(0x1298ed) }, intensity: { value: .48 } },
+    vertexShader: 'varying vec2 q; void main(){q=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+    fragmentShader: 'varying vec2 q; uniform vec3 color; uniform float intensity; void main(){float d=dot(q,q); gl_FragColor=vec4(color,intensity*exp(-4.5*d)*(1.-smoothstep(.5,1.,d)));}'
+  });
+
+  function segments(parent, material, paths) {
+    const values = [];
+    for (const path of paths) for (let i = 1; i < path.length; i++) values.push(...path[i - 1], ...path[i]);
+    const geo = new T.BufferGeometry().setAttribute('position', new T.Float32BufferAttribute(values, 3));
+    const result = new T.LineSegments(geo, material);
+    parent.add(result);
+    return result;
+  }
+  function instances(parent, material, parts, qualitySensitive = false) {
+    const batch = new T.InstancedMesh(unit, material, parts.length);
+    parts.forEach(([x, y, z, w, h, d, yaw = 0], i) => {
+      meshState.position.set(x, y, z); meshState.scale.set(w, h, d); meshState.rotation.set(0, yaw, 0);
+      meshState.updateMatrix(); batch.setMatrixAt(i, meshState.matrix);
+    });
+    batch.userData.originalCount = parts.length;
+    batch.userData.qualitySensitive = qualitySensitive;
+    parent.add(batch);
+    return batch;
+  }
+  const square = (w, h, d = w) => {
+    const a = w / 2, b = d / 2;
+    return [[-a, h, -b], [a, h, -b], [a, h, b], [-a, h, b], [-a, h, -b]];
+  };
+  function border(w, y, clipped = .14) {
+    const a = w / 2, b = a - clipped;
+    return [[-b, y, -a], [b, y, -a], [a, y, -b], [a, y, b], [b, y, a], [-b, y, a], [-a, y, b], [-a, y, -b], [-b, y, -a]];
+  }
+  function slab(parent, size, y, depth, material, cut = .16) {
+    const edge = border(size, 0, cut).map(([x, , z]) => new T.Vector2(x, z));
+    const shape = new T.Shape(edge);
+    const geo = new T.ExtrudeGeometry(shape, { depth, bevelEnabled: true, bevelSegments: 1, steps: 1,
+      bevelSize: .032, bevelThickness: .021, curveSegments: 1 });
+    geo.rotateX(-Math.PI / 2);
+    const mesh = new T.Mesh(geo, material);
+    mesh.position.y = y;
+    parent.add(mesh);
+    segments(parent, outlines, [border(size, y + depth + .024, cut)]);
+    return mesh;
+  }
+
+  // Layer zero anchors the assembly. The integrated surfaces stay readable when the pins are decimated.
+  const layers = [3.82, 3.57, 3.27, 2.94, 2.62, 2.23].map((width, i, all) => {
+    const board = new T.Group();
+    rig.add(board);
+    const cap = i === all.length - 1;
+    const boardDepth = i === 0 ? .226 : .13;
+    slab(board, width, -.08, boardDepth, i === 0 || cap ? titanium : pcb);
+    slab(board, width * .933, boardDepth - .058, .034, cap ? base : dark, .12);
+    const paths = [border(width * .84, boardDepth + .003)];
+    const connectors = [], statusLights = [], controllers = [], heatsinks = [];
+    for (const x of [-1, 1]) for (const z of [-1, 1]) {
+      const span = width * .405;
+      statusLights.push([x * span, boardDepth + .04, z * span, .09, .032, .09]);
+      paths.push([[x * span, boardDepth + .013, z * span], [x * span, boardDepth + .013, z * span * .79], [x * span * .78, boardDepth + .013, z * span * .63]]);
+    }
+    // Two interleaved connector rows let Standard hide half without leaving an empty edge.
+    for (const stagger of [0, 1]) for (let n = stagger; n < 20; n += 2) {
+      const x = ((n - 9.5) / 27) * width;
+      const edge = width * .494;
+      for (const side of [-1, 1]) {
+        connectors.push([x, boardDepth * .31, side * edge, .047, .073, .17]);
+        connectors.push([side * edge, boardDepth * .31, x, .17, .073, .047]);
+      }
+    }
+    for (let n = 0; n < 12; n++) {
+      const x = (n - 5.5) * width / 16;
+      const s = n % 2 ? 1 : -1;
+      const y = boardDepth + .013;
+      const channel = .63 + n % 3 * .093;
+      paths.push([[x, y, s * .40], [x, y, s * channel], [x + .12, y, s * (channel + .12)], [x + .12, y, s * width * .423]]);
+    }
+    if (cap) {
+      slab(board, 1.87, .105, .096, titanium, .15);
+      slab(board, 1.59, .203, .026, base, .10);
+      slab(board, 1.29, .231, .042, chipGlass, .11);
+      slab(board, .69, .283, .021, live, .087);
+      instances(board, die, [[0, .318, 0, .46, .014, .46]]);
+      for (let n = -6; n <= 6; n++) {
+        const p = n * .115;
+        heatsinks.push([p, .12, .872, .044, .025, .161], [p, .12, -.872, .044, .025, .161]);
+      }
+      paths.push(square(1.04, .284), square(.82, .295));
+    } else {
+      slab(board, i % 2 ? 1.06 : 1.25, boardDepth + .041, .175, i % 2 ? live : base, .11);
+      for (let n = 0; n < 12; n++) {
+        const a = n * Math.PI / 6;
+        controllers.push([Math.cos(a) * width * .352, boardDepth + .054, Math.sin(a) * width * .352, .19 + n % 3 * .045, .094, .285, -a]);
+      }
+      for (let n = -4; n <= 4; n++) heatsinks.push([n * .094, boardDepth + .053, -.76, .031, .055, .27]);
+    }
+    instances(board, pin, connectors, true);
+    instances(board, titanium, heatsinks, true);
+    if (controllers.length) instances(board, base, controllers, true);
+    instances(board, live, statusLights);
+    segments(board, tracesMat, paths);
+    return board;
+  });
+
+  const arcs = (r, start, length, y, n = 96) => Array.from({ length: n }, (_, i) => {
+    const a = start + i / (n - 1) * length;
+    return [r * Math.cos(a), y, r * Math.sin(a)];
+  });
+  const full = Math.PI * 2;
+  const ticks = Array.from({ length: 64 }, (_, i) => {
+    const a = i * full / 64, r = i % 8 ? 3.64 : 3.77;
+    return [[3.54 * Math.cos(a), -1.82, 3.54 * Math.sin(a)], [r * Math.cos(a), -1.82, r * Math.sin(a)]];
+  });
+  segments(orbit, ring, [arcs(3.18, 0, full, -1.82), arcs(3.54, 0, full, -1.82), ...ticks]);
+  const outerRing = new T.Group();
+  orbit.add(outerRing);
+  segments(outerRing, cold, [arcs(3.91, .28, 2.45, -1.824, 56), arcs(3.91, 3.57, 1.15, -1.824, 48), arcs(2.96, 0, 2.2, .4, 64)]);
+  const planes = new T.Group();
+  rig.add(planes);
+  for (let i = 0; i < 4; i++) {
+    const plane = new T.Mesh(soft, glass);
+    plane.position.set(Math.cos(i * full / 4) * 2.55, .45 - i * .19, Math.sin(i * full / 4) * 2.55);
+    plane.rotation.y = -i * full / 4 + Math.PI / 2;
+    plane.scale.set(1.05, .57, 1);
+    planes.add(plane);
+  }
+  const underglow = new T.Mesh(soft, halo);
+  underglow.rotation.x = -Math.PI / 2; underglow.position.y = -1.81; underglow.scale.setScalar(5.7);
+  orbit.add(underglow);
+  const beacon = new T.Mesh(new T.SphereGeometry(.095, 12, 8), new T.MeshBasicMaterial({
+    color: 0xb7f6ff, toneMapped: false, transparent: true, opacity: 0, depthWrite: false
+  }));
+  rig.add(beacon);
+
+  const channelCount = 10;
+  const links = new T.Group();
+  rig.add(links);
+  const channelPosition = new Float32Array(channelCount * 5 * 6);
+  const lineBuffer = new T.BufferAttribute(channelPosition, 3).setUsage(T.DynamicDrawUsage);
+  const lineGeometry = new T.BufferGeometry().setAttribute('position', lineBuffer);
+  const channels = new T.LineSegments(lineGeometry, tracesMat);
+  channels.frustumCulled = false; links.add(channels);
+  const endpoints = new Float32Array(channelCount * 2 * 3);
+  const signalCount = 110;
+  const signalBuffer = new T.Float32BufferAttribute(new Float32Array(3 * signalCount), 3).setUsage(T.DynamicDrawUsage);
+  const signalGeo = new T.BufferGeometry().setAttribute('position', signalBuffer);
+  const signals = new T.Points(signalGeo, pointsMaterial); signals.frustumCulled = false;
+  rig.add(signals);
+  const grid = new T.Group();
+  scene.add(grid);
+  const gridMaterial = new T.LineBasicMaterial({ color: 0x507f94, transparent: true, opacity: .15, depthWrite: false });
+  const gridPaths = [];
+  for (let i = -14; i <= 14; i++) gridPaths.push([[-19, -3.35, i], [19, -3.35, i]], [[i, -3.35, -19], [i, -3.35, 19]]);
+  segments(grid, gridMaterial, gridPaths);
+
+  // Stable world coordinates make the particle layers reproducible when navigating back.
+  const fieldSize = 135;
+  const fieldMaterial = new T.PointsMaterial({ color: 0x6b9bbf, size: .053, opacity: .47, transparent: true, depthWrite: false, fog: true });
+  const space = new T.Group();
+  scene.add(space);
+  const fields = [0, 1, 2].map((layer) => {
+    const field = new Float32Array(fieldSize * 3);
+    let state = 45129 + layer * 127;
+    const random = () => { state = (Math.imul(state, 1664525) + 1013904223) >>> 0; return state / 4294967296; };
+    for (let i = 0; i < fieldSize; i++) {
+      field[i * 3] = (random() - .5) * (18 + layer * 7);
+      field[i * 3 + 1] = (random() - .5) * 11;
+      field[i * 3 + 2] = -(layer * 5 + random() * 4);
+    }
+    const geo = new T.BufferGeometry().setAttribute('position', new T.Float32BufferAttribute(field, 3));
+    const stars = new T.Points(geo, fieldMaterial.clone());
+    stars.material.size *= 1 - layer * .15;
+    space.add(stars);
+    return stars;
+  });
+  fieldMaterial.dispose();
+  const islands = new T.Group();
+  scene.add(islands);
+  const shapes = Array.from({ length: 12 }, (_, i) => {
+    const object = new T.Group();
+    instances(object, i % 2 ? titanium : base, [[0, 0, 0, .22 + i % 4 * .12, .038, .47]]);
+    segments(object, tracesMat, [border(.53, .06, .078)]);
+    islands.add(object);
+    return object;
+  });
+  const emblem = new T.Group();
+  assembly.add(emblem);
+  segments(emblem, cold, [[[-1.1,-.83,0],[-1.1,.91,0],[.31,-.83,0],[.88,-.83,0],[1.32,-.23,0],[1.32,.34,0],[.88,.91,0],[.33,.91,0],[.33,-.27,0]],
+    [[-1.73,-1.27,0],[-1.73,1.32,0],[1.77,1.32,0],[1.77,-1.27,0],[-1.73,-1.27,0]]]);
+
+  function quality(profile) {
+    rig.traverse(node => {
+      if (node.userData.qualitySensitive) node.count = Math.floor(node.userData.originalCount * profile.instances);
+    });
+    planes.visible = profile.glass;
+    shapes.forEach((shape, i) => { shape.visible = i < profile.shapes; });
+  }
+
+  function animate(state, t, pointer, intro, profile) {
+    const assemblyAlpha = state.presence;
+    rig.visible = assemblyAlpha > .035 && state.converge < .965;
+    orbit.visible = rig.visible;
+    emblem.visible = state.converge > .18;
+    emblem.scale.setScalar(.21 + state.converge * .65);
+    emblem.position.y = Math.sin(t * .82) * .1;
+    emblem.rotation.y = -.22 + Math.sin(t * .6) * .09;
+    if (rig.visible) {
+      const phase = 1 - intro;
+      beacon.visible = intro < .68;
+      beacon.material.opacity = Math.sin(Math.PI * Math.min(1, intro / .68)) * .95;
+      beacon.scale.setScalar(.54 + intro * 4.3);
+      rig.rotation.set(pointer.y * .13 + state.pitch, state.turn + pointer.x * .27 + Math.sin(t * .37) * .10, state.roll);
+      rig.position.y = Math.sin(t * .91) * .075;
+      const spread = state.spread;
+      layers.forEach((board, i) => {
+        const a = i * Math.PI * .47 + state.turn * .56;
+        const arrival = T.MathUtils.smootherstep(intro, i * .056, .69 + i * .056);
+        const residual = 1 - arrival;
+        board.visible = intro > .105 + i * .041;
+        board.position.set(Math.cos(a) * state.splay * (i % 2 ? 1.1 : .69) + residual * Math.cos(a) * 2.8,
+          (i - 2.4) * (.17 + spread * .44) + Math.sin(t * (.81 + i * .04) + i) * .035 + residual * (i - 2) * .48,
+          Math.sin(a) * state.splay * .69 + residual * Math.sin(a) * 2.2);
+        board.rotation.set(Math.sin(a) * state.unfold * .68 + residual * .33,
+          Math.sin(t * (.49 + i * .12) + i) * (.023 + state.splay * .021) + state.unfold * i * .34 + residual * .7,
+          Math.cos(a) * state.unfold * .49 - residual * .3);
+        board.scale.setScalar(.68 + arrival * .32);
+      });
+      orbit.rotation.y = t * .13 + pointer.x * .17;
+      outerRing.rotation.y = -t * .19;
+      orbit.scale.setScalar((.7 + intro * .3 + state.splay * .045) * (.7 + state.orbit * .3));
+      underglow.scale.setScalar(5.6 + Math.sin(t * 1.7) * .22 + state.splay * .52);
+      halo.uniforms.intensity.value = (state.energy * .54 + phase * .5) * assemblyAlpha;
+      glass.uniforms.time.value = t;
+      glass.uniforms.power.value = state.energy * .55 * assemblyAlpha;
+      live.emissiveIntensity = state.energy * (1.1 + Math.sin(t * 2.1) * .19) + phase * .85;
+      die.color.setRGB(.30 + state.energy * .18 + phase * .2, .73 + state.energy * .22, 1);
+      cold.opacity = (.31 + state.energy * .32) * assemblyAlpha;
+      ring.opacity = (.19 + state.energy * .24) * assemblyAlpha;
+      outlines.opacity = .48 * assemblyAlpha;
+      tracesMat.opacity = (.29 + state.energy * .2) * assemblyAlpha;
+      for (let i = 0; i < channelCount; i++) {
+        const angle = i * full / channelCount + t * .07;
+        const range = .81 + state.splay * .63;
+        const source = layers[i % layers.length].position;
+        const target = layers[(i + 2) % layers.length].position;
+        const j = i * 6;
+        endpoints[j] = source.x + Math.cos(angle) * range; endpoints[j + 1] = source.y + .11; endpoints[j + 2] = source.z + Math.sin(angle) * range;
+        endpoints[j + 3] = target.x + Math.cos(angle + .45) * range; endpoints[j + 4] = target.y + .12; endpoints[j + 5] = target.z + Math.sin(angle + .45) * range;
+        for (let p = 0; p < 5; p++) {
+          for (let k = 0; k < 2; k++) {
+            const f = (p + k) / 5;
+            const n = i * 30 + p * 6 + k * 3;
+            channelPosition[n] = T.MathUtils.lerp(endpoints[j], endpoints[j + 3], f) + Math.sin(f * Math.PI) * Math.cos(angle) * .24;
+            channelPosition[n + 1] = T.MathUtils.lerp(endpoints[j + 1], endpoints[j + 4], f);
+            channelPosition[n + 2] = T.MathUtils.lerp(endpoints[j + 2], endpoints[j + 5], f) + Math.sin(f * Math.PI) * Math.sin(angle) * .24;
+          }
+        }
+      }
+      lineBuffer.needsUpdate = true;
+      const visibleSignals = Math.round(profile.signals * state.density);
+      signalGeo.setDrawRange(0, visibleSignals);
+      for (let i = 0; i < visibleSignals; i++) {
+        const j = (i % channelCount) * 30;
+        const f = (t * (.14 + i % 5 * .033) + i * .086) % 1;
+        const step = Math.min(4, Math.floor(f * 5));
+        const p = j + step * 6;
+        const sub = f * 5 - step;
+        signalBuffer.setXYZ(i, T.MathUtils.lerp(channelPosition[p], channelPosition[p + 3], sub) + pointer.x * .035,
+          T.MathUtils.lerp(channelPosition[p + 1], channelPosition[p + 4], sub), T.MathUtils.lerp(channelPosition[p + 2], channelPosition[p + 5], sub));
+      }
+      signalBuffer.needsUpdate = true;
+    }
+    if (!rig.visible) cold.opacity = state.converge * .69;
+    grid.rotation.y = .22 + state.turn * .18;
+    grid.position.set(-2.8 + pointer.x * .55, state.gridY, -4);
+    gridMaterial.opacity = state.grid * .16;
+    fields.forEach((field, i) => {
+      field.geometry.setDrawRange(0, Math.round(profile.field * state.density * (1 - i * .13)));
+      field.position.set(pointer.x * (.37 - i * .09) + Math.sin(t * .19 + i) * .29, pointer.y * .15, 0);
+      field.material.opacity = state.air * (.26 - .05 * i);
+      field.visible = state.air > .03;
+    });
+    islands.visible = state.field > .03;
+    if (islands.visible) shapes.forEach((shape, i) => {
+      const a = i * 2.39996 + t * (.066 + i % 3 * .021);
+      const range = 5.2 + i % 4 * 1.03;
+      shape.position.set(Math.cos(a) * range, Math.sin(a * 1.6) * 3.7 - .6, -3 - i % 3 * 1.5);
+      shape.rotation.set(a * .39, a * .54, a * .14);
+      shape.scale.setScalar(state.field * (.56 + i % 3 * .26));
+    });
+  }
+
+  return { assembly, animate, quality };
+}
+
+function buildEnvironmentTexture(T, renderer) {
+  const width = 128, height = 64;
+  const pixels = new Float32Array(width * height * 4);
+  const panels = [[.23, .29, .15, .095, .62, .91, 1], [.66, .37, .08, .24, .22, .67, 1], [.91, .58, .13, .07, .34, .53, .82]];
+  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) {
+    const i = (y * width + x) * 4;
+    pixels[i] = .027; pixels[i + 1] = .041; pixels[i + 2] = .067; pixels[i + 3] = 1;
+    for (const [cx, cy, sx, sy, r, g, b] of panels) {
+      const dx = (x / width - cx) / sx, dy = (y / height - cy) / sy;
+      const strength = Math.exp(-3.4 * (dx * dx + dy * dy)) * 2.1;
+      pixels[i] += strength * r; pixels[i + 1] += strength * g; pixels[i + 2] += strength * b;
+    }
+  }
+  const image = new T.DataTexture(pixels, width, height, T.RGBAFormat, T.FloatType);
+  image.mapping = T.EquirectangularReflectionMapping;
+  image.needsUpdate = true;
+  const generator = new T.PMREMGenerator(renderer);
+  const map = generator.fromEquirectangular(image);
+  generator.dispose(); image.dispose();
+  return map;
+}
+
+(() => {
+  'use strict';
+  // NAM.DO settings. Profiles cap internal pixel count, geometry details and frame cadence.
+  const config = {
+    enabled: true, mobile: true, initial: 'auto', riseAfter: 4,
+    profiles: {
+      standard: { dpr: 1, mpx: 1.22, fps: 30, field: 22, signals: 25, instances: .55, glass: false, shapes: 3, bloom: false },
+      high: { dpr: 1.45, mpx: 2.1, fps: 60, field: 72, signals: 63, instances: .83, glass: true, shapes: 7, bloom: false },
+      ultra: { dpr: 1.8, mpx: 2.75, fps: 60, field: 135, signals: 110, instances: 1, glass: true, shapes: 12, bloom: true }
+    }
+  };
+  const field = document.querySelector('[data-core-slot]');
+  if (!field) return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const compact = matchMedia('(max-width: 650px)');
+  const coarse = matchMedia('(pointer: coarse)');
+  const root = document.documentElement;
+  const select = field.querySelector('[data-quality-select]');
+  const badge = field.querySelector('[data-quality-value]');
+  const modes = ['lite', 'standard', 'high', 'ultra'];
+  let choice = config.initial;
+  let runtime, pending, modulePromise, observer;
+  let failure = false, waiting = false, eligible = false;
+  let autoTier = coarse.matches || (navigator.hardwareConcurrency || 4) <= 4 || (navigator.deviceMemory || 8) <= 4 ? 'standard' : 'high';
+  try { choice = localStorage.getItem('namdo.visual') || choice; } catch { /* Local settings remain available. */ }
+  if (!['auto', ...modes].includes(choice)) choice = 'auto';
+  select.value = choice;
+  function mode() {
+    if (!config.enabled || !config.mobile && compact.matches || reduced.matches || navigator.connection?.saveData || failure) return 'lite';
+    return choice === 'auto' ? autoTier : choice;
+  }
+  function label(tier, reason = '') {
+    root.dataset.quality = tier;
+    badge.textContent = `${choice === 'auto' ? 'Auto · ' : ''}${tier[0].toUpperCase() + tier.slice(1)}`;
+    badge.title = reason;
+    badge.setAttribute('aria-label', reason ? `${badge.textContent}. ${reason}` : badge.textContent);
+  }
+  function release() {
+    runtime?.destroy();
+    runtime = null;
+  }
+  function update() {
+    const tier = mode();
+    if (tier === 'lite') {
+      const contextLost = field.dataset.renderer === 'context-lost';
+      release();
+      field.dataset.renderer = contextLost ? 'context-lost' : 'fallback';
+      label(tier, reduced.matches ? 'Giảm chuyển động đang bật' : failure ? 'WebGL hiện không khả dụng' : 'Hiển thị đồ họa SVG');
+    } else if (runtime) {
+      runtime.changeQuality(tier);
+      label(tier);
+    } else if (eligible && !waiting) {
+      start();
+    }
+  }
+  function importThree() {
+    const url = document.body.dataset.three || 'https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.min.js';
+    return window.namdoPreviewLoadThree ? window.namdoPreviewLoadThree() : import(url);
+  }
+  async function start() {
+    waiting = true;
+    try {
+      modulePromise ??= importThree();
+      pending = modulePromise;
+      const T = await pending;
+      if (pending && mode() !== 'lite' && !document.hidden && !runtime) {
+        runtime = createScene(T, mode());
+        label(mode());
+      }
+    } catch {
+      failure = true;
+      modulePromise = undefined;
+      update();
+    } finally {
+      const retry = !pending && !document.hidden && !runtime && mode() !== 'lite';
+      pending = null;
+      waiting = false;
+      if (retry) update();
+    }
+  }
+  function adjustAuto(direction) {
+    if (choice !== 'auto') return;
+    const index = modes.indexOf(autoTier);
+    const ceiling = coarse.matches ? 2 : 3;
+    const next = modes[Math.max(0, Math.min(ceiling, index + direction))];
+    if (next !== autoTier) { autoTier = next; update(); }
+  }
+
+  select.addEventListener('change', () => {
+    choice = select.value;
+    failure = false;
+    if (choice === 'auto' && autoTier === 'lite') autoTier = 'standard';
+    try { localStorage.setItem('namdo.visual', choice); } catch { /* Keep in-memory selection. */ }
+    update();
+  });
+  const settings = field.querySelector('[data-visual-settings]');
+  settings.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && settings.open) { settings.open = false; settings.querySelector('summary').focus(); }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (settings.open && !settings.contains(event.target)) settings.open = false;
+  }, { passive: true });
+  reduced.addEventListener('change', update);
+  compact.addEventListener('change', update);
+  navigator.connection?.addEventListener('change', update);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !runtime) update(); });
+  addEventListener('pagehide', () => { pending = null; release(); });
+  addEventListener('pageshow', event => { if (event.persisted) update(); });
+  if ('IntersectionObserver' in window) {
+    observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) { eligible = true; observer.disconnect(); update(); }
+    }, { rootMargin: '200px' });
+    observer.observe(document.querySelector('main'));
+  } else eligible = true;
+  label(mode());
+  update();
+
+  // Ordered anchor states share one world. Interpolation never depends on scroll direction.
+  const states = {
+    identity: { turn: -.46, pitch: -.055, roll: .035, spread: 1.04, splay: .15, unfold: .06, presence: 1, energy: .88, orbit: 1, density: .79, air: .61, grid: .38, gridY: .02, field: .23, converge: 0, azimuth: .38, altitude: .35, distance: 11.6, size: 1, x: .76, y: .49 },
+    about: { turn: .19, pitch: .04, roll: -.045, spread: .71, splay: .34, unfold: .13, presence: .31, energy: .32, orbit: .53, density: .45, air: .48, grid: .2, gridY: -.55, field: .13, converge: 0, azimuth: .54, altitude: .48, distance: 13.4, size: .38, x: .858, y: .36 },
+    engineering: { turn: .68, pitch: -.11, roll: .16, spread: 1.58, splay: 1.24, unfold: .68, presence: .64, energy: .91, orbit: .82, density: 1, air: .81, grid: .57, gridY: -.10, field: .74, converge: 0, azimuth: .69, altitude: .29, distance: 12.5, size: .51, x: .835, y: .40 },
+    projects: { turn: 1.43, pitch: -.27, roll: -.40, spread: .54, splay: 1.68, unfold: 1.05, presence: .54, energy: .65, orbit: .5, density: .67, air: .65, grid: .77, gridY: .42, field: .66, converge: 0, azimuth: .82, altitude: .57, distance: 12.3, size: .53, x: .824, y: .37 },
+    gallery: { turn: 1.61, pitch: .05, roll: -.08, spread: .41, splay: .25, unfold: .23, presence: 0, energy: .12, orbit: .13, density: .18, air: .32, grid: .07, gridY: -.6, field: .07, converge: 0, azimuth: .76, altitude: .45, distance: 14.1, size: .35, x: .88, y: .39 },
+    lab: { turn: 2.28, pitch: .04, roll: .13, spread: 1.07, splay: 2.02, unfold: .68, presence: .62, energy: 1, orbit: .88, density: 1, air: .85, grid: .62, gridY: .2, field: .87, converge: 0, azimuth: .63, altitude: .25, distance: 13.5, size: .51, x: .84, y: .37 },
+    blog: { turn: 2.73, pitch: 0, roll: .03, spread: .36, splay: .24, unfold: .16, presence: .035, energy: .11, orbit: .14, density: .13, air: .29, grid: .045, gridY: -.67, field: .05, converge: 0, azimuth: .57, altitude: .42, distance: 15.0, size: .32, x: .88, y: .36 },
+    contact: { turn: 3.11, pitch: .02, roll: 0, spread: .1, splay: .05, unfold: .02, presence: .65, energy: .42, orbit: .27, density: .32, air: .32, grid: .11, gridY: -.05, field: .10, converge: 1, azimuth: .21, altitude: .22, distance: 13.1, size: .39, x: .84, y: .48 }
+  };
+
+  function createScene(T, initialTier) {
+    const controller = new AbortController();
+    const canvas = document.createElement('canvas');
+    canvas.className = 'core-canvas';
+    canvas.setAttribute('aria-hidden', 'true');
+    const context = canvas.getContext('webgl2', { alpha: true, antialias: false, powerPreference: coarse.matches ? 'low-power' : 'default' });
+    if (!context) throw Error('WebGL2 unavailable');
+    const renderer = new T.WebGLRenderer({ canvas, context, alpha: true, antialias: false });
+    renderer.setClearColor(0x000000, 0);
+    renderer.toneMapping = T.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.36;
+    const scene = new T.Scene();
+    scene.fog = new T.FogExp2(0x0b1320, .038);
+    const camera = new T.PerspectiveCamera(37, 1, .1, 65);
+    const world = buildEngineeringWorld(T, scene);
+    const lighting = new T.HemisphereLight(0xc2d9fe, 0x142233, 2.3);
+    const key = new T.DirectionalLight(0xd7e7ff, 3.9);
+    const edge = new T.DirectionalLight(0x3ca9f3, 3.1);
+    const pulse = new T.PointLight(0x29c9ff, 14, 7, 2);
+    scene.add(lighting, key, key.target, edge, edge.target);
+    world.assembly.add(pulse);
+    const cool = new T.Color(0x34a7ee), neutral = new T.Color(0xb6d9e5);
+    const right = new T.Vector3(), up = new T.Vector3();
+    const bufferSize = new T.Vector2();
+    const sections = [...document.querySelectorAll('[data-scene]')];
+    const contentRoot = document.querySelector('main');
+    const homeLogo = document.querySelector('.footer-top .brand svg');
+    const pointer = { x: 0, y: 0, targetX: 0, targetY: 0 };
+    const state = {};
+    let quality = initialTier, profile = config.profiles[quality];
+    let env, bloom, frame = 0, trigger, frameRect, brandRect, w, h, scrollPositions;
+    let rendered = false, gone = false, lastDraw = 0, lastTick = 0, progress = 0, target = 0;
+    let activeScene = '', fastWindows = 0, slowWindows = 0, sampleTime = 0, sampledFrames = 0;
+    let movementAt = 0, quietFrame = false;
+    const timer = setupGPUTimer(context);
+    const watchdog = { fps: 0, gpuMs: 0 };
+    const listen = (node, type, listener, options = {}) => node.addEventListener(type, listener, { ...options, signal: controller.signal });
+    const lerp = T.MathUtils.lerp, clamp = T.MathUtils.clamp;
+
+    function resize() {
+      if (gone) return;
+      w = window.innerWidth; h = window.innerHeight;
+      const rect = field.getBoundingClientRect();
+      const brand = homeLogo?.getBoundingClientRect();
+      frameRect = { x: rect.left + rect.width * .5, top: rect.top + scrollY, height: rect.height, width: rect.width };
+      brandRect = brand && { x: brand.left + brand.width / 2, y: brand.top + scrollY + brand.height / 2 };
+      const available = Math.sqrt(profile.mpx * 1e6 / (w * h));
+      renderer.setPixelRatio(Math.min(devicePixelRatio || 1, profile.dpr, available));
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h; camera.updateProjectionMatrix();
+      if (bloom) {
+        renderer.getDrawingBufferSize(bufferSize);
+        bloom.resize(bufferSize);
+      }
+      scrollPositions = sections.map((section, i) => i ? section.getBoundingClientRect().top + scrollY - h * .31 : 0);
+      updateScroll();
+    }
+    function changeQuality(value) {
+      quality = value; profile = config.profiles[value];
+      if (value !== 'standard' && !env) {
+        try { env = buildEnvironmentTexture(T, renderer); } catch { /* Keep direct lighting. */ }
+      }
+      scene.environment = value === 'standard' ? null : env?.texture || null;
+      if (profile.bloom && !bloom) bloom = makeBloom(T, renderer);
+      if (!profile.bloom && bloom) { bloom.dispose(); bloom = null; }
+      world.quality(profile);
+      fastWindows = slowWindows = sampledFrames = 0;
+      sampleTime = 0;
+      resize();
+    }
+    function wake() {
+      if (!frame && !gone && !document.hidden) frame = requestAnimationFrame(now => {
+        try { tick(now); } catch {
+          failure = true;
+          update();
+        }
+      });
+    }
+    function updateScroll() {
+      if (!scrollPositions) return;
+      const next = scrollPositions.findIndex(point => point > scrollY);
+      if (next < 1) target = next === 0 ? 0 : scrollPositions.length - 1;
+      else target = next - 1 + clamp((scrollY - scrollPositions[next - 1]) / Math.max(1, scrollPositions[next] - scrollPositions[next - 1]), 0, 1);
+      movementAt = performance.now(); wake();
+    }
+    function pointerMove(event) {
+      if (event.pointerType !== 'mouse') return;
+      const overHero = activeScene === 'identity' && event.clientX >= frameRect.x - frameRect.width * .6;
+      pointer.targetX = overHero ? clamp((event.clientX - frameRect.x) / (frameRect.width * .5), -1, 1) : (event.clientX / w - .5) * .49;
+      pointer.targetY = overHero ? clamp((event.clientY - frameRect.top + scrollY - frameRect.height / 2) / (frameRect.height * .5), -1, 1) : (event.clientY / h - .5) * .36;
+      movementAt = performance.now(); wake();
+    }
+    function neutralPointer() { pointer.targetX = pointer.targetY = 0; wake(); }
+    function measure(now) {
+      if (quietFrame || choice !== 'auto' && !field.dataset.metricsEnabled) {
+        sampleTime = 0; sampledFrames = 0; return;
+      }
+      if (!sampleTime) sampleTime = now;
+      sampledFrames++;
+      if (now - sampleTime < 1650) return;
+      const measured = (sampledFrames - 1) * 1000 / (now - sampleTime);
+      watchdog.fps = measured;
+      canvas.dataset.fps = measured.toFixed(1);
+      canvas.dataset.drawCalls = String(renderer.info.render.calls);
+      canvas.dataset.triangles = String(renderer.info.render.triangles);
+      if (watchdog.gpuMs) canvas.dataset.gpuMs = watchdog.gpuMs.toFixed(2);
+      if (choice === 'auto') {
+        const slow = measured < (quality === 'standard' ? 18 : 43);
+        const fast = quality !== 'standard' && measured > 57 && (!watchdog.gpuMs || watchdog.gpuMs < 13);
+        slowWindows = slow ? slowWindows + 1 : 0;
+        fastWindows = fast ? fastWindows + 1 : 0;
+        if (slowWindows >= 2) { slowWindows = 0; adjustAuto(-1); }
+        else if (fastWindows >= config.riseAfter) { fastWindows = 0; adjustAuto(1); }
+      }
+      sampleTime = now; sampledFrames = 1;
+    }
+    function tick(now) {
+      frame = 0;
+      if (gone || document.hidden) return;
+      const step = Math.min(.065, lastTick ? (now - lastTick) / 1000 : 1 / 60);
+      lastTick = now;
+      progress = lerp(progress, target, 1 - Math.exp(-step * 8.9));
+      pointer.x = lerp(pointer.x, pointer.targetX, 1 - Math.exp(-step * 5.1));
+      pointer.y = lerp(pointer.y, pointer.targetY, 1 - Math.exp(-step * 5.1));
+      const first = Math.floor(progress), last = Math.min(sections.length - 1, first + 1);
+      const f = T.MathUtils.smootherstep(progress - first, 0, 1);
+      const a = states[sections[first].dataset.scene], b = states[sections[last].dataset.scene];
+      for (const name of Object.keys(a)) state[name] = lerp(a[name], b[name], f);
+      const selected = sections[f < .5 ? first : last].dataset.scene;
+      if (selected !== activeScene) {
+        root.dataset.scene = selected;
+        canvas.dataset.scene = selected;
+        activeScene = selected;
+      }
+      const start = window.namdoIntro;
+      const intro = start && first === 0 ? start.progress(now) : 1;
+      const visibleHero = frameRect.top + frameRect.height - scrollY > 25 && frameRect.top - scrollY < h;
+      const afterFooter = brandRect && brandRect.y - scrollY < -50;
+      if (afterFooter) { canvas.style.opacity = '0'; quietFrame = true; sampleTime = 0; sampledFrames = 0; return; }
+      const isSmall = compact.matches;
+      if (isSmall && !visibleHero) {
+        state.presence *= .29; state.air *= .57; state.grid *= .43; state.field *= .46;
+      }
+      quietFrame = now - movementAt > 380 && (!visibleHero && (activeScene === 'blog' || activeScene === 'gallery' || isSmall));
+      const gap = quietFrame ? 90 : profile.fps === 30 ? 30.5 : 0;
+      if (lastDraw && now - lastDraw < gap) { wake(); return; }
+      lastDraw = now;
+
+      const t = now / 1000;
+      const identityWeight = first === 0 ? 1 - f : 0;
+      const azimuth = state.azimuth + pointer.x * .09 - (1 - intro) * .17;
+      const altitude = state.altitude - pointer.y * .065 + (1 - intro) * .09;
+      const distance = state.distance + (1 - intro) * 2.1;
+      camera.position.set(Math.sin(azimuth) * Math.cos(altitude) * distance,
+        Math.sin(altitude) * distance, Math.cos(azimuth) * Math.cos(altitude) * distance);
+      if (field.dataset.metricsEnabled) {
+        canvas.dataset.cameraAzimuth = azimuth.toFixed(3);
+        canvas.dataset.pointerX = pointer.x.toFixed(3);
+      }
+      camera.lookAt(0, 0, 0);
+      const sceneHeight = 2 * Math.tan(camera.fov * Math.PI / 360) * distance;
+      const px = lerp(state.x * w, frameRect.x, identityWeight);
+      const heroY = frameRect.top - scrollY + frameRect.height * .465;
+      const anchorY = state.y * h;
+      const footerBlend = state.converge && brandRect ? clamp((h * 1.1 - (brandRect.y - scrollY)) / (h * .71), 0, .88) : 0;
+      const x = lerp(px, brandRect?.x || px, footerBlend);
+      const y = lerp(lerp(anchorY, heroY, identityWeight), brandRect ? clamp(brandRect.y - scrollY, 75, h * .62) : anchorY, footerBlend);
+      right.set(1, 0, 0).applyQuaternion(camera.quaternion);
+      up.set(0, 1, 0).applyQuaternion(camera.quaternion);
+      world.assembly.position.copy(right).multiplyScalar((x / w - .5) * sceneHeight * camera.aspect);
+      world.assembly.position.addScaledVector(up, (.5 - y / h) * sceneHeight);
+      const size = lerp(h * state.size * .80, Math.min(frameRect.width * .90, frameRect.height * .91), identityWeight);
+      world.assembly.scale.setScalar(size / h * sceneHeight / 6.81 * (.46 + .54 * state.presence) * (1 - footerBlend * .55));
+      world.animate(state, t, pointer, intro, profile);
+      const baseLight = root.dataset.theme === 'light' ? .85 : 1;
+      key.position.copy(world.assembly.position).addScaledVector(right, -4 + pointer.x * 2.1).addScaledVector(up, 6 - pointer.y * 1.4);
+      key.position.z += 6;
+      edge.position.copy(world.assembly.position).addScaledVector(right, 4); edge.position.z -= 4;
+      key.target.position.copy(world.assembly.position); edge.target.position.copy(world.assembly.position);
+      key.intensity = baseLight * (2.23 + state.energy * 1.38);
+      edge.intensity = baseLight * (1.28 + state.energy * 1.72);
+      edge.color.copy(neutral).lerp(cool, state.energy);
+      lighting.intensity = 1.65 + state.energy * .52;
+      pulse.position.set(pointer.x * .51, .65 - pointer.y * .19, 1.03);
+      pulse.intensity = (8 + state.energy * 11) * (1 + Math.sin(t * 2.45) * .16 + (1 - intro) * .6);
+      canvas.style.opacity = String(baseLight * lerp(1, .45 + state.presence * .52, 1 - identityWeight));
+      watchdog.gpuMs = timer.poll() || watchdog.gpuMs;
+      const timed = timer.begin();
+      if (bloom) bloom.render(scene, camera);
+      else renderer.render(scene, camera);
+      if (timed) timer.end();
+      if (!rendered) { rendered = true; field.dataset.renderer = 'webgl'; field.classList.add('webgl-ready'); }
+      measure(now);
+      if (!quietFrame || Math.abs(progress - target) > .008) wake();
+    }
+    function visibility() {
+      if (document.hidden) {
+        cancelAnimationFrame(frame); frame = 0; lastTick = 0; sampledFrames = 0; sampleTime = 0;
+      } else { movementAt = performance.now(); wake(); }
+    }
+    function lost(event) {
+      event.preventDefault();
+      field.dataset.renderer = 'context-lost'; failure = true; update();
+    }
+    function addTrigger() {
+      if (trigger || !window.ScrollTrigger || !window.gsap) return;
+      window.gsap.registerPlugin(window.ScrollTrigger);
+      trigger = window.ScrollTrigger.create({ start: 0, end: 'max', onUpdate: updateScroll });
+    }
+    const resizeObserver = new ResizeObserver(resize);
+    resizeObserver.observe(contentRoot); resizeObserver.observe(field);
+    listen(window, 'resize', resize, { passive: true });
+    listen(window, 'scroll', () => { if (!trigger) updateScroll(); }, { passive: true });
+    listen(window, 'namdo:motion', addTrigger, { once: true });
+    listen(window, 'pointermove', pointerMove, { passive: true });
+    listen(document.documentElement, 'pointerleave', neutralPointer);
+    listen(window, 'blur', neutralPointer);
+    listen(document, 'visibilitychange', visibility);
+    listen(canvas, 'webglcontextlost', lost);
+    document.body.append(canvas);
+    changeQuality(initialTier);
+    progress = target;
+    addTrigger();
+
+    return {
+      changeQuality,
+      destroy() {
+        if (gone) return;
+        gone = true; cancelAnimationFrame(frame); controller.abort(); resizeObserver.disconnect(); trigger?.kill();
+        timer.dispose(); bloom?.dispose(); env?.dispose();
+        const geometries = new Set(), materials = new Set();
+        scene.traverse(item => {
+          if (item.geometry) geometries.add(item.geometry);
+          if (item.material) materials.add(item.material);
+          if (item.isInstancedMesh) item.dispose();
+        });
+        geometries.forEach(item => item.dispose()); materials.forEach(item => item.dispose());
+        renderer.dispose(); renderer.forceContextLoss(); canvas.remove();
+        delete root.dataset.scene; field.classList.remove('webgl-ready');
+      }
+    };
+  }
+
+  function makeBloom(T, renderer) {
+    const target = new T.WebGLRenderTarget(1, 1, { depthBuffer: true });
+    const quad = new T.PlaneGeometry(2, 2);
+    const composition = new T.Scene();
+    const camera = new T.Camera();
+    const shader = new T.ShaderMaterial({
+      depthTest: false, depthWrite: false, uniforms: { inputFrame: { value: target.texture }, pixel: { value: new T.Vector2(1, 1) } },
+      vertexShader: 'varying vec2 st; void main(){st=uv; gl_Position=vec4(position.xy,0.,1.);}',
+      fragmentShader: `varying vec2 st; uniform sampler2D inputFrame; uniform vec2 pixel;
+        vec3 bright(vec2 p){vec4 c=texture2D(inputFrame,p); return c.rgb*smoothstep(.68,.96,max(c.b,max(c.g,c.r)))*c.a;}
+        void main(){vec4 mainColor=texture2D(inputFrame,st); vec2 s=4.5*pixel;
+          vec3 glow=.09*(bright(st+vec2(s.x,0.))+bright(st-vec2(s.x,0.))+bright(st+vec2(0.,s.y))+bright(st-vec2(0.,s.y)))+
+            .055*(bright(st+s)+bright(st-s)+bright(st+vec2(s.x,-s.y))+bright(st+vec2(-s.x,s.y)));
+          float alpha=max(mainColor.a,max(glow.b,max(glow.g,glow.r))*.72);
+          gl_FragColor=vec4(mainColor.rgb+glow,alpha);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+        }`
+    });
+    composition.add(new T.Mesh(quad, shader));
+    return {
+      resize(size) { target.setSize(size.x, size.y); shader.uniforms.pixel.value.set(1 / size.x, 1 / size.y); },
+      render(scene, view) {
+        const autoReset = renderer.info.autoReset;
+        renderer.info.autoReset = false; renderer.info.reset();
+        renderer.setRenderTarget(target); renderer.render(scene, view);
+        renderer.setRenderTarget(null); renderer.render(composition, camera);
+        renderer.info.autoReset = autoReset;
+      },
+      dispose() { target.dispose(); quad.dispose(); shader.dispose(); }
+    };
+  }
+
+  function setupGPUTimer(gl) {
+    const extension = gl.getExtension('EXT_disjoint_timer_query_webgl2');
+    let query = null, tick = 0;
+    return {
+      begin() {
+        if (!extension || query || ++tick % 32) return false;
+        query = gl.createQuery();
+        if (!query) return false;
+        gl.beginQuery(extension.TIME_ELAPSED_EXT, query); return true;
+      },
+      end() { gl.endQuery(extension.TIME_ELAPSED_EXT); },
+      poll() {
+        if (!query || !gl.getQueryParameter(query, gl.QUERY_RESULT_AVAILABLE)) return 0;
+        const milliseconds = gl.getParameter(extension.GPU_DISJOINT_EXT) ? 0 : gl.getQueryParameter(query, gl.QUERY_RESULT) / 1e6;
+        gl.deleteQuery(query); query = null; return milliseconds;
+      },
+      dispose() { if (query) gl.deleteQuery(query); }
+    };
+  }
+})();
+
+})();
+</script></body></html>
