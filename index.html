@@ -320,6 +320,8 @@ body#layout .site-header { position: static; }
 .site-footer { position: relative; background: linear-gradient(180deg, var(--bg), var(--bg-alt)); }
 
 .visual-settings { position: absolute; z-index: 5; top: 8%; right: 3%; color: var(--text); }
+.core-motion-toggle { position: absolute; z-index: 5; top: 8%; left: 7%; min-height: 44px; max-width: 55%; padding: 0 11px; border: 1px solid var(--motion-border); border-radius: 5px; color: var(--cyan); background: var(--header); font: 600 11px/1.25 var(--mono); }
+.core-motion-toggle:hover { border-color: var(--cyan); }
 .visual-settings summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 11px; border: 1px solid var(--line); border-radius: 5px; background: var(--header); font: 500 10px/1.25 var(--mono); letter-spacing: .012em; }
 .visual-settings summary::-webkit-details-marker { display: none; }
 .visual-settings summary .icon { width: 15px; height: 15px; color: var(--cyan); }
@@ -478,6 +480,7 @@ body#layout .site-header { position: static; }
       <div class="visual-frame" aria-hidden="true"></div>
       <img class="core-fallback" src="/assets/engineering-core.svg" alt="" width="760" height="650" decoding="async" />
       <figcaption><span class="core-mark"></span><span>ENGINEERING CORE<small>EXPLODED ASSEMBLY</small></span></figcaption>
+      <button class="core-motion-toggle" type="button" data-core-motion="true" hidden="hidden">Bật chuyển động 3D</button>
       <details class="visual-settings" data-visual-settings="true">
         <summary aria-label="Cài đặt hiệu ứng hình ảnh"><svg xmlns="http://www.w3.org/2000/svg" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h8m4 0h6M3 17h4m4 0h10"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg> <span data-quality-value="true" aria-live="polite">Auto</span></summary>
         <div class="visual-panel"><label for="visual-quality">Hiệu ứng 3D</label>
@@ -1780,17 +1783,28 @@ function buildEnvironmentTexture(T, renderer) {
   const root = document.documentElement;
   const select = field.querySelector('[data-quality-select]');
   const badge = field.querySelector('[data-quality-value]');
+  const motionToggle = field.querySelector('[data-core-motion]');
   const modes = ['lite', 'standard', 'high', 'ultra'];
   let choice = config.initial;
   let runtime, pending, modulePromise, observer;
   let failure = false, waiting = false, eligible = false;
+  let motionRequested = false, replayAssembly = false;
   let autoTier = coarse.matches || (navigator.hardwareConcurrency || 4) <= 4 || (navigator.deviceMemory || 8) <= 4 ? 'standard' : 'high';
   try { choice = localStorage.getItem('namdo.visual') || choice; } catch { /* Local settings remain available. */ }
   if (!['auto', ...modes].includes(choice)) choice = 'auto';
   select.value = choice;
+  function systemLimits3D() {
+    return !config.enabled || (!config.mobile && compact.matches) || navigator.connection?.saveData;
+  }
   function mode() {
-    if (!config.enabled || !config.mobile && compact.matches || reduced.matches || navigator.connection?.saveData || failure) return 'lite';
+    if (systemLimits3D() || failure) return 'lite';
+    if (motionRequested) return choice === 'high' || choice === 'ultra' ? choice : 'standard';
+    if (reduced.matches) return 'lite';
     return choice === 'auto' ? autoTier : choice;
+  }
+  function syncMotionToggle() {
+    motionToggle.hidden = systemLimits3D() || (!reduced.matches && !motionRequested);
+    motionToggle.textContent = motionRequested ? 'Tắt chuyển động 3D' : 'Bật chuyển động 3D';
   }
   function label(tier, reason = '') {
     root.dataset.quality = tier;
@@ -1804,14 +1818,16 @@ function buildEnvironmentTexture(T, renderer) {
   }
   function update() {
     const tier = mode();
+    if (failure) motionRequested = replayAssembly = false;
+    syncMotionToggle();
     if (tier === 'lite') {
       const contextLost = field.dataset.renderer === 'context-lost';
       release();
       field.dataset.renderer = contextLost ? 'context-lost' : 'fallback';
-      label(tier, reduced.matches ? 'Giảm chuyển động đang bật' : failure ? 'WebGL hiện không khả dụng' : 'Hiển thị đồ họa SVG');
+      label(tier, failure ? 'WebGL hiện không khả dụng' : reduced.matches ? 'Giảm chuyển động đang bật' : 'Hiển thị đồ họa SVG');
     } else if (runtime) {
       runtime.changeQuality(tier);
-      label(tier);
+      label(tier, motionRequested ? 'Đang phát chuyển động 3D trên trang này' : '');
     } else if (eligible && !waiting) {
       start();
     }
@@ -1828,7 +1844,7 @@ function buildEnvironmentTexture(T, renderer) {
       const T = await pending;
       if (pending && mode() !== 'lite' && !document.hidden && !runtime) {
         runtime = createScene(T, mode());
-        label(mode());
+        label(mode(), motionRequested ? 'Đang phát chuyển động 3D trên trang này' : '');
       }
     } catch {
       failure = true;
@@ -1842,15 +1858,22 @@ function buildEnvironmentTexture(T, renderer) {
     }
   }
   function adjustAuto(direction) {
-    if (choice !== 'auto') return;
+    if (choice !== 'auto' || motionRequested) return;
     const index = modes.indexOf(autoTier);
     const ceiling = coarse.matches ? 2 : 3;
     const next = modes[Math.max(0, Math.min(ceiling, index + direction))];
     if (next !== autoTier) { autoTier = next; update(); }
   }
 
+  motionToggle.addEventListener('click', () => {
+    motionRequested = !motionRequested;
+    replayAssembly = motionRequested;
+    if (motionRequested) failure = false;
+    update();
+  });
   select.addEventListener('change', () => {
     choice = select.value;
+    if (choice === 'lite') motionRequested = replayAssembly = false;
     failure = false;
     if (choice === 'auto' && autoTier === 'lite') autoTier = 'standard';
     try { localStorage.setItem('namdo.visual', choice); } catch { /* Keep in-memory selection. */ }
@@ -1921,7 +1944,7 @@ function buildEnvironmentTexture(T, renderer) {
     const state = {};
     let quality = initialTier, profile = config.profiles[quality];
     let env, bloom, frame = 0, trigger, frameRect, brandRect, w, h, scrollPositions;
-    let rendered = false, gone = false, lastDraw = 0, lastTick = 0, progress = 0, target = 0;
+    let rendered = false, gone = false, lastDraw = 0, lastTick = 0, progress = 0, target = 0, replayStarted = null;
     let activeScene = '', fastWindows = 0, slowWindows = 0, sampleTime = 0, sampledFrames = 0;
     let movementAt = 0, quietFrame = false;
     const timer = setupGPUTimer(context);
@@ -2025,7 +2048,11 @@ function buildEnvironmentTexture(T, renderer) {
         activeScene = selected;
       }
       const start = window.namdoIntro;
-      const intro = start && first === 0 ? start.progress(now) : 1;
+      if (replayAssembly && first === 0) {
+        replayStarted = now;
+        replayAssembly = false;
+      }
+      const intro = first > 0 ? 1 : replayStarted !== null ? Math.min(1, (now - replayStarted) / 1580) : start?.progress(now) ?? 1;
       const visibleHero = frameRect.top + frameRect.height - scrollY > 25 && frameRect.top - scrollY < h;
       const afterFooter = brandRect && brandRect.y - scrollY < -50;
       if (afterFooter) { canvas.style.opacity = '0'; quietFrame = true; sampleTime = 0; sampledFrames = 0; return; }
